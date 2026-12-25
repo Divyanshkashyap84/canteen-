@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "breakfast__samosa",
+  "menuItemId": "bs_01",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "samosa",
+  "templateId": "breakfast",
+  "categoryDisplay": "Breakfast",
+  "name": "Samosa",
+  "basePriceInr": 30,
+  "priceInr": 30,
+  "prepMinutes": 3,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "frying_finish",
+    "steam"
+  ],
+  "cookingLabel": "Flaky golden fry & chutney",
+  "accentColor": "#C67B28",
+  "stageBackground": "#FFF7E0",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "main",
+      "label": "Flaky Samosa Shell",
+      "kind": "samosa_cone",
+      "color": "#C9842E",
+      "accent": "#9A5B14",
+      "offsetY": 24,
+      "assembledY": 6,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "fill",
+      "label": "Peas & Potato Filling",
+      "kind": "filling_preview",
+      "color": "#B9923C",
+      "accent": "#4C9A45",
+      "offsetY": -12,
+      "assembledY": -4,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Tamarind Dip",
+      "kind": "chutney_cup",
+      "color": "#3D8C40",
+      "accent": "#7A3519",
+      "offsetY": -44,
+      "assembledY": -14,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Crisp golden shell",
+    "Preview spiced filling",
+    "Serve with fresh chutney"
+  ],
+  "assets": {
+    "dir": "/assets/food/breakfast/samosa",
+    "configJson": "/assets/food/breakfast/samosa/config.json",
+    "thumbnail": "/assets/food/breakfast/samosa/thumbnail.webp",
+    "hero": "/assets/food/breakfast/samosa/hero.webp",
+    "assembled": "/assets/food/breakfast/samosa/assembled.webp",
+    "exploded": "/assets/food/breakfast/samosa/exploded.webp",
+    "modelGlb": "/assets/food/breakfast/samosa/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "kind": "samosa"
+  }
+}

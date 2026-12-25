@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "burger__cheese-aloo-tikki",
+  "menuItemId": "bg_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-aloo-tikki",
+  "templateId": "burger",
+  "categoryDisplay": "Burger",
+  "name": "Cheese Aloo Tikki Burger",
+  "basePriceInr": 110,
+  "priceInr": 110,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Toasted bun & warm cheese melt",
+  "accentColor": "#D97B29",
+  "stageBackground": "#FFF0DF",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "bun_bot",
+      "label": "Toasted Bun Base",
+      "kind": "bun_bottom",
+      "color": "#D99643",
+      "accent": "#FBE6BE",
+      "offsetY": 92,
+      "assembledY": 42,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "sauce",
+      "label": "Creamy Burger Sauce",
+      "kind": "mayo_swirl",
+      "color": "#FFF5DE",
+      "accent": "#F29F58",
+      "offsetY": 56,
+      "assembledY": 24,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "patty",
+      "label": "Herb Aloo Tikki Patty",
+      "kind": "aloo_patty",
+      "color": "#B86E22",
+      "accent": "#E0A145",
+      "offsetY": -4,
+      "assembledY": -2,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Melted Cheese Slice",
+      "kind": "cheese_slice",
+      "color": "#FFC93C",
+      "accent": "#FFE58F",
+      "offsetY": -36,
+      "assembledY": -16,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 4
+    },
+    {
+      "id": "bun_top",
+      "label": "Sesame Bun Crown",
+      "kind": "bun_top",
+      "color": "#CF842E",
+      "accent": "#FFF0CC",
+      "offsetY": -94,
+      "assembledY": -36,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Set bottom bun",
+    "Spread sauce",
+    "Place aloo tikki",
+    "Melt cheese slice",
+    "Cap sesame bun"
+  ],
+  "assets": {
+    "dir": "/assets/food/burger/cheese-aloo-tikki",
+    "configJson": "/assets/food/burger/cheese-aloo-tikki/config.json",
+    "thumbnail": "/assets/food/burger/cheese-aloo-tikki/thumbnail.webp",
+    "hero": "/assets/food/burger/cheese-aloo-tikki/hero.webp",
+    "assembled": "/assets/food/burger/cheese-aloo-tikki/assembled.webp",
+    "exploded": "/assets/food/burger/cheese-aloo-tikki/exploded.webp",
+    "modelGlb": "/assets/food/burger/cheese-aloo-tikki/model.glb",
+    "fallbackPhoto": "/assets/food/burger.jpg"
+  },
+  "visualFlags": {
+    "hasVeg": false,
+    "hasCheese": true
+  }
+}

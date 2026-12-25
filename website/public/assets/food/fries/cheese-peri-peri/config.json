@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "fries__cheese-peri-peri",
+  "menuItemId": "ff_04",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-peri-peri",
+  "templateId": "fries",
+  "categoryDisplay": "Fries",
+  "name": "Cheese Peri Peri Fries",
+  "basePriceInr": 130,
+  "priceInr": 130,
+  "prepMinutes": 7,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "cheese_melt",
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Peri-peri dust & warm cheese pour",
+  "accentColor": "#D93B26",
+  "stageBackground": "#FFECE6",
+  "hasSteam": true,
+  "servingVessel": "carton",
+  "layers": [
+    {
+      "id": "box",
+      "label": "Kraft Serving Carton",
+      "kind": "fries_box",
+      "color": "#C83E2B",
+      "accent": "#FFF1D4",
+      "offsetY": 64,
+      "assembledY": 24,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "sticks",
+      "label": "Crispy Golden Batons",
+      "kind": "fries_sticks",
+      "color": "#F2B83B",
+      "accent": "#C98A1C",
+      "offsetY": -12,
+      "assembledY": -2,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "peri",
+      "label": "Fiery Peri-Peri Dust",
+      "kind": "peri_peri_dust",
+      "color": "#D93B26",
+      "accent": "#FF8042",
+      "offsetY": -48,
+      "assembledY": -12,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "cheese",
+      "label": "Silky Cheese Sauce",
+      "kind": "cheese_sauce_drip",
+      "color": "#FFCE44",
+      "accent": "#FFF2B2",
+      "offsetY": -68,
+      "assembledY": -20,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Position carton",
+    "Drop golden fries",
+    "Dust peri-peri spice",
+    "Drizzle cheese sauce"
+  ],
+  "assets": {
+    "dir": "/assets/food/fries/cheese-peri-peri",
+    "configJson": "/assets/food/fries/cheese-peri-peri/config.json",
+    "thumbnail": "/assets/food/fries/cheese-peri-peri/thumbnail.webp",
+    "hero": "/assets/food/fries/cheese-peri-peri/hero.webp",
+    "assembled": "/assets/food/fries/cheese-peri-peri/assembled.webp",
+    "exploded": "/assets/food/fries/cheese-peri-peri/exploded.webp",
+    "modelGlb": "/assets/food/fries/cheese-peri-peri/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "peri": true,
+    "cheese": true
+  }
+}

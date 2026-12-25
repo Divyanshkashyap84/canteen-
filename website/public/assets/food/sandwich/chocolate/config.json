@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__chocolate",
+  "menuItemId": "sw_07",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "chocolate",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Chocolate Sandwich",
+  "basePriceInr": 50,
+  "priceInr": 50,
+  "prepMinutes": 5,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "steam"
+  ],
+  "cookingLabel": "Crisp golden toast press",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Rich Chocolate Spread",
+      "kind": "bread_spread",
+      "color": "#4E2A1A",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/chocolate",
+    "configJson": "/assets/food/sandwich/chocolate/config.json",
+    "thumbnail": "/assets/food/sandwich/chocolate/thumbnail.webp",
+    "hero": "/assets/food/sandwich/chocolate/hero.webp",
+    "assembled": "/assets/food/sandwich/chocolate/assembled.webp",
+    "exploded": "/assets/food/sandwich/chocolate/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/chocolate/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": false,
+    "sev": false,
+    "alooMatar": false,
+    "veg": false,
+    "cheese": false,
+    "triple": false,
+    "choco": true
+  }
+}

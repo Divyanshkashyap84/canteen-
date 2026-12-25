@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "momos__fried-peri-peri",
+  "menuItemId": "mm_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "fried-peri-peri",
+  "templateId": "momos",
+  "categoryDisplay": "Momos",
+  "name": "Fried Peri Peri Momos",
+  "basePriceInr": 100,
+  "priceInr": 100,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "frying_finish",
+    "seasoning_drop",
+    "steam"
+  ],
+  "cookingLabel": "Golden fried & tossed in peri-peri",
+  "accentColor": "#C82F23",
+  "stageBackground": "#FFEDE6",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "momos",
+      "label": "Crisp Fried Dumplings",
+      "kind": "momo_dumplings",
+      "color": "#E3AA5C",
+      "accent": "#B0702B",
+      "offsetY": 28,
+      "assembledY": 8,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "dip",
+      "label": "Fiery Garlic Red Dip",
+      "kind": "red_dip",
+      "color": "#C82F23",
+      "accent": "#FF6B4A",
+      "offsetY": -16,
+      "assembledY": 4,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "peri",
+      "label": "Peri-Peri Seasoning",
+      "kind": "peri_peri_dust",
+      "color": "#D93B26",
+      "offsetY": -56,
+      "assembledY": -18,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Plate golden momos",
+    "Place fiery garlic dip",
+    "Dust peri-peri spice"
+  ],
+  "assets": {
+    "dir": "/assets/food/momos/fried-peri-peri",
+    "configJson": "/assets/food/momos/fried-peri-peri/config.json",
+    "thumbnail": "/assets/food/momos/fried-peri-peri/thumbnail.webp",
+    "hero": "/assets/food/momos/fried-peri-peri/hero.webp",
+    "assembled": "/assets/food/momos/fried-peri-peri/assembled.webp",
+    "exploded": "/assets/food/momos/fried-peri-peri/exploded.webp",
+    "modelGlb": "/assets/food/momos/fried-peri-peri/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "peri": true
+  }
+}

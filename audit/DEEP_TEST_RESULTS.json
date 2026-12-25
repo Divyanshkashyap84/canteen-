@@ -1,0 +1,93 @@
+{
+  "executedAt": "2026-12-25T19:11:09.712Z",
+  "totalExecuted": 17,
+  "passed": 17,
+  "failed": 0,
+  "results": [
+    {
+      "group": "STATE_MACHINE",
+      "name": "Collected and Refunded orders are strictly terminal",
+      "status": "PASS"
+    },
+    {
+      "group": "STATE_MACHINE",
+      "name": "Payment cannot jump straight from UNVERIFIED to REFUNDED",
+      "status": "PASS"
+    },
+    {
+      "group": "STATE_MACHINE",
+      "name": "Late payment webhook NEVER regresses PREPARING/READY/COLLECTED/CANCELLED",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Stock reservation never yields negative inventory",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Pickup capacity rejects requests when full or closed",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Collection allowed strictly once for READY + merchant_confirmed orders",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Total refunds can never exceed captured payment",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Journal entries must balance strictly in integer paise",
+      "status": "PASS"
+    },
+    {
+      "group": "INVARIANTS",
+      "name": "Authoritative total rejects zero, negative, fractional, or oversized quantities",
+      "status": "PASS"
+    },
+    {
+      "group": "PROPERTY_GST",
+      "name": "500 randomized GST breakdowns obey taxable + tax === grandTotal & zero paise drift",
+      "status": "PASS"
+    },
+    {
+      "group": "PROPERTY_REFUND",
+      "name": "300 randomized partial refund sequences never exceed captured payment",
+      "status": "PASS"
+    },
+    {
+      "group": "CONCURRENCY",
+      "name": "1,000 concurrent customers vs 100 dishes & 80 pickup slots => 80 accepted, 920 alternatives, 20 remaining stock, 0 oversold",
+      "status": "PASS"
+    },
+    {
+      "group": "RBAC_MATRIX",
+      "name": "All 9 roles enforce least-privilege across 15 permissions (135 checks)",
+      "status": "PASS"
+    },
+    {
+      "group": "CRYPTO",
+      "name": "verifyPinSalted rejects malformed hex/salt rows safely without throwing",
+      "status": "PASS"
+    },
+    {
+      "group": "WEBHOOK_SECURITY",
+      "name": "Webhook verifies rawBody HMAC signature and rejects non-UPI or tampered payloads",
+      "status": "PASS"
+    },
+    {
+      "group": "API_CHECKOUT",
+      "name": "Checkout rejects non-UPI payment methods cleanly with 400",
+      "status": "PASS"
+    },
+    {
+      "group": "MENU_CATALOG",
+      "name": "referenceMenu.ts contains 14 categories, 77 unique base dishes, and flagged blurred prices",
+      "status": "PASS"
+    }
+  ]
+}

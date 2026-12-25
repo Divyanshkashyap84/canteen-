@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chinese__veg-hakka-noodles",
+  "menuItemId": "cn_04",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "veg-hakka-noodles",
+  "templateId": "chinese",
+  "categoryDisplay": "Chinese",
+  "name": "Veg Hakka Noodles",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 9,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "wok_toss",
+    "steam"
+  ],
+  "cookingLabel": "High-flame wok tossing & glaze",
+  "accentColor": "#C4452B",
+  "stageBackground": "#FCECE4",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Wok Bowl",
+      "kind": "wok_bowl",
+      "color": "#242320",
+      "accent": "#44413B",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "main",
+      "label": "Hakka Noodles",
+      "kind": "chinese_noodles",
+      "color": "#E9B95C",
+      "accent": "#B85A26",
+      "offsetY": -10,
+      "assembledY": -4,
+      "motion": "toss",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veggies",
+      "label": "Peppers & Spring Onion",
+      "kind": "wok_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94B38",
+      "offsetY": -48,
+      "assembledY": -18,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Heat wok bowl",
+    "Toss main dish",
+    "Add crunchy veggies"
+  ],
+  "assets": {
+    "dir": "/assets/food/chinese/veg-hakka-noodles",
+    "configJson": "/assets/food/chinese/veg-hakka-noodles/config.json",
+    "thumbnail": "/assets/food/chinese/veg-hakka-noodles/thumbnail.webp",
+    "hero": "/assets/food/chinese/veg-hakka-noodles/hero.webp",
+    "assembled": "/assets/food/chinese/veg-hakka-noodles/assembled.webp",
+    "exploded": "/assets/food/chinese/veg-hakka-noodles/exploded.webp",
+    "modelGlb": "/assets/food/chinese/veg-hakka-noodles/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "style": "noodles",
+    "gravy": false,
+    "hasPaneer": false
+  }
+}

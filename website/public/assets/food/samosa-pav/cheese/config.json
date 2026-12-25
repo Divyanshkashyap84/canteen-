@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "samosa-pav__cheese",
+  "menuItemId": "vd_03",
+  "variantLabel": "Cheese",
+  "variantDeltaInr": 20,
+  "slug": "cheese",
+  "templateId": "samosa-pav",
+  "categoryDisplay": "Samosa Pav",
+  "name": "Cheese Samosa Pav",
+  "basePriceInr": 40,
+  "priceInr": 60,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt",
+    "cheese_melt"
+  ],
+  "cookingLabel": "Loaded cheese blanket",
+  "accentColor": "#D97B29",
+  "stageBackground": "#FFF3E1",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#E3A44E",
+      "offsetY": 78,
+      "assembledY": 34,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Tamarind Chutney",
+      "kind": "chutney_spread",
+      "color": "#3D8C40",
+      "accent": "#7A3519",
+      "offsetY": 34,
+      "assembledY": 12,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "samosa",
+      "label": "Crispy Samosa",
+      "kind": "samosa_cone",
+      "color": "#C9852E",
+      "accent": "#9A5B14",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "butter",
+      "label": "Warm Butter",
+      "kind": "butter_pat",
+      "color": "#F8D45C",
+      "offsetY": -40,
+      "assembledY": -18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Grated Cheese",
+      "kind": "grated_cheese",
+      "color": "#FFD966",
+      "offsetY": -60,
+      "assembledY": -24,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 4
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#D48A2D",
+      "offsetY": -96,
+      "assembledY": -42,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 5
+    }
+  ],
+  "timelineSteps": [
+    "Separate pav",
+    "Layer chutneys",
+    "Place samosa",
+    "Spread butter",
+    "Top with cheese",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/samosa-pav/cheese",
+    "configJson": "/assets/food/samosa-pav/cheese/config.json",
+    "thumbnail": "/assets/food/samosa-pav/cheese/thumbnail.webp",
+    "hero": "/assets/food/samosa-pav/cheese/hero.webp",
+    "assembled": "/assets/food/samosa-pav/cheese/assembled.webp",
+    "exploded": "/assets/food/samosa-pav/cheese/exploded.webp",
+    "modelGlb": "/assets/food/samosa-pav/cheese/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": true,
+    "cheese": true
+  }
+}

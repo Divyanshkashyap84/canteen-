@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__aloo-matar-grill",
+  "menuItemId": "sw_08",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "aloo-matar-grill",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Aloo Matar Grill",
+  "basePriceInr": 60,
+  "priceInr": 60,
+  "prepMinutes": 7,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "steam"
+  ],
+  "cookingLabel": "Crisp golden toast press",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Mint Green Chutney",
+      "kind": "bread_spread",
+      "color": "#3E8C40",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "aloo",
+      "label": "Aloo Matar Masala",
+      "kind": "aloo_matar_fill",
+      "color": "#BA7B24",
+      "accent": "#4C9A45",
+      "offsetY": 18,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Pack aloo matar",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/aloo-matar-grill",
+    "configJson": "/assets/food/sandwich/aloo-matar-grill/config.json",
+    "thumbnail": "/assets/food/sandwich/aloo-matar-grill/thumbnail.webp",
+    "hero": "/assets/food/sandwich/aloo-matar-grill/hero.webp",
+    "assembled": "/assets/food/sandwich/aloo-matar-grill/assembled.webp",
+    "exploded": "/assets/food/sandwich/aloo-matar-grill/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/aloo-matar-grill/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": true,
+    "sev": false,
+    "alooMatar": true,
+    "veg": false,
+    "cheese": false,
+    "triple": false,
+    "choco": false
+  }
+}

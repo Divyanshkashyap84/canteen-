@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "samosa-pav__oil",
+  "menuItemId": "vd_03",
+  "variantLabel": "Oil",
+  "variantDeltaInr": 0,
+  "slug": "oil",
+  "templateId": "samosa-pav",
+  "categoryDisplay": "Samosa Pav",
+  "name": "Oil Samosa Pav",
+  "basePriceInr": 40,
+  "priceInr": 40,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam"
+  ],
+  "cookingLabel": "Crisp classic oil finish",
+  "accentColor": "#D97B29",
+  "stageBackground": "#FFF3E1",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#D99B4E",
+      "offsetY": 78,
+      "assembledY": 34,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Tamarind Chutney",
+      "kind": "chutney_spread",
+      "color": "#3D8C40",
+      "accent": "#7A3519",
+      "offsetY": 34,
+      "assembledY": 12,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "samosa",
+      "label": "Crispy Samosa",
+      "kind": "samosa_cone",
+      "color": "#C9852E",
+      "accent": "#9A5B14",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#C98439",
+      "offsetY": -96,
+      "assembledY": -42,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Separate pav",
+    "Layer chutneys",
+    "Place samosa",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/samosa-pav/oil",
+    "configJson": "/assets/food/samosa-pav/oil/config.json",
+    "thumbnail": "/assets/food/samosa-pav/oil/thumbnail.webp",
+    "hero": "/assets/food/samosa-pav/oil/hero.webp",
+    "assembled": "/assets/food/samosa-pav/oil/assembled.webp",
+    "exploded": "/assets/food/samosa-pav/oil/exploded.webp",
+    "modelGlb": "/assets/food/samosa-pav/oil/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "cheese": false
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "fries__french",
+  "menuItemId": "ff_01",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "french",
+  "templateId": "fries",
+  "categoryDisplay": "Fries",
+  "name": "French Fries",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 6,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "frying_finish"
+  ],
+  "cookingLabel": "Fresh golden salted crunch",
+  "accentColor": "#E09F1F",
+  "stageBackground": "#FFF7E0",
+  "hasSteam": true,
+  "servingVessel": "carton",
+  "layers": [
+    {
+      "id": "box",
+      "label": "Kraft Serving Carton",
+      "kind": "fries_box",
+      "color": "#C83E2B",
+      "accent": "#FFF1D4",
+      "offsetY": 64,
+      "assembledY": 24,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "sticks",
+      "label": "Crispy Golden Batons",
+      "kind": "fries_sticks",
+      "color": "#F2B83B",
+      "accent": "#C98A1C",
+      "offsetY": -12,
+      "assembledY": -2,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    }
+  ],
+  "timelineSteps": [
+    "Position carton",
+    "Drop golden fries"
+  ],
+  "assets": {
+    "dir": "/assets/food/fries/french",
+    "configJson": "/assets/food/fries/french/config.json",
+    "thumbnail": "/assets/food/fries/french/thumbnail.webp",
+    "hero": "/assets/food/fries/french/hero.webp",
+    "assembled": "/assets/food/fries/french/assembled.webp",
+    "exploded": "/assets/food/fries/french/exploded.webp",
+    "modelGlb": "/assets/food/fries/french/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "peri": false,
+    "cheese": false
+  }
+}

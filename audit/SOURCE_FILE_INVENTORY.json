@@ -1,0 +1,1146 @@
+{
+  "generatedAt": "2026-12-25T19:11:09.376Z",
+  "excludedDirectories": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build",
+    ".gradle",
+    ".idea",
+    ".aistudio"
+  ],
+  "totalFiles": 271,
+  "totalBytes": 49945925,
+  "countsByCategory": {
+    "config_or_docs": 41,
+    "android_app": 65,
+    "android_test": 5,
+    "audit_report": 8,
+    "supabase_sql": 7,
+    "serverless_api": 9,
+    "food_asset": 90,
+    "tooling_script": 6,
+    "web_customer": 21,
+    "web_erp": 12,
+    "web_food_studio": 7
+  },
+  "countsByExtension": {
+    ".apk": 1,
+    ".example": 2,
+    "(none)": 3,
+    ".kts": 3,
+    ".json": 95,
+    ".pro": 1,
+    ".kt": 38,
+    ".xml": 12,
+    ".jpg": 11,
+    ".ttf": 5,
+    ".png": 12,
+    ".properties": 3,
+    ".md": 11,
+    ".sql": 6,
+    ".keystore": 1,
+    ".base64": 1,
+    ".rules": 1,
+    ".js": 12,
+    ".toml": 1,
+    ".jar": 1,
+    ".html": 1,
+    ".svg": 1,
+    ".txt": 1,
+    ".mjs": 6,
+    ".tsx": 24,
+    ".ts": 16,
+    ".css": 1,
+    ".tsbuildinfo": 1
+  },
+  "files": [
+    {
+      "path": ".build-outputs/app-debug.apk",
+      "ext": ".apk",
+      "bytes": 38338298,
+      "category": "config_or_docs"
+    },
+    {
+      "path": ".env.example",
+      "ext": ".example",
+      "bytes": 252,
+      "category": "config_or_docs"
+    },
+    {
+      "path": ".gitignore",
+      "ext": "(none)",
+      "bytes": 284,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/.gitignore",
+      "ext": "(none)",
+      "bytes": 7,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "ext": ".kts",
+      "bytes": 5248,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/google-services.json",
+      "ext": ".json",
+      "bytes": 3632,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "ext": ".pro",
+      "bytes": 751,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/ExampleInstrumentedTest.kt",
+      "ext": ".kt",
+      "bytes": 643,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "ext": ".xml",
+      "bytes": 1406,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/core/AppCheckHelper.kt",
+      "ext": ".kt",
+      "bytes": 2860,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/core/FirestoreErrorHandler.kt",
+      "ext": ".kt",
+      "bytes": 1784,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/core/QrCodeMatrix.kt",
+      "ext": ".kt",
+      "bytes": 9348,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/AppLanguage.kt",
+      "ext": ".kt",
+      "bytes": 9403,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/CentralSyncEngine.kt",
+      "ext": ".kt",
+      "bytes": 9245,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/LocalCanteenStore.kt",
+      "ext": ".kt",
+      "bytes": 62788,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/MenuSeedCatalog.kt",
+      "ext": ".kt",
+      "bytes": 16000,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/Models.kt",
+      "ext": ".kt",
+      "bytes": 20774,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/PaymentDecisionEngine.kt",
+      "ext": ".kt",
+      "bytes": 11493,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/PaymentIntelligenceEngine.kt",
+      "ext": ".kt",
+      "bytes": 19443,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/StaffRbac.kt",
+      "ext": ".kt",
+      "bytes": 6590,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/WorkloadEngine.kt",
+      "ext": ".kt",
+      "bytes": 9739,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/MainActivity.kt",
+      "ext": ".kt",
+      "bytes": 23063,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/notifications/CanteenNotificationHelper.kt",
+      "ext": ".kt",
+      "bytes": 4961,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/components/CanteenComponents.kt",
+      "ext": ".kt",
+      "bytes": 38451,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/components/CustomerIdentityCard.kt",
+      "ext": ".kt",
+      "bytes": 11928,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/components/DishConstructionPreview.kt",
+      "ext": ".kt",
+      "bytes": 30200,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/components/FoodStudioDialog.kt",
+      "ext": ".kt",
+      "bytes": 31124,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/AdminLoginScreen.kt",
+      "ext": ".kt",
+      "bytes": 13025,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/OwnerErpScreens.kt",
+      "ext": ".kt",
+      "bytes": 33956,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/OwnerMenuAdminScreens.kt",
+      "ext": ".kt",
+      "bytes": 64482,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/OwnerOrdersKitchenScreens.kt",
+      "ext": ".kt",
+      "bytes": 69124,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StaffAndOpsScreens.kt",
+      "ext": ".kt",
+      "bytes": 21764,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentCartScreen.kt",
+      "ext": ".kt",
+      "bytes": 34368,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentHomeScreen.kt",
+      "ext": ".kt",
+      "bytes": 34239,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentMenuScreen.kt",
+      "ext": ".kt",
+      "bytes": 26468,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentOrdersScreen.kt",
+      "ext": ".kt",
+      "bytes": 28001,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentProfileScreen.kt",
+      "ext": ".kt",
+      "bytes": 8035,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/screens/StudentSavedScreen.kt",
+      "ext": ".kt",
+      "bytes": 10468,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/theme/Color.kt",
+      "ext": ".kt",
+      "bytes": 1860,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/theme/Theme.kt",
+      "ext": ".kt",
+      "bytes": 3231,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/ui/theme/Type.kt",
+      "ext": ".kt",
+      "bytes": 3590,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/java/com/example/viewmodel/CanteenViewModel.kt",
+      "ext": ".kt",
+      "bytes": 30677,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_canteen_foreground.jpg",
+      "ext": ".jpg",
+      "bytes": 401768,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "ext": ".xml",
+      "bytes": 183,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "ext": ".xml",
+      "bytes": 289,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/img_canteen_hero.jpg",
+      "ext": ".jpg",
+      "bytes": 807946,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/img_food_beverages.jpg",
+      "ext": ".jpg",
+      "bytes": 773566,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/img_food_burger_1798219607017.jpg",
+      "ext": ".jpg",
+      "bytes": 750058,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/img_food_meals.jpg",
+      "ext": ".jpg",
+      "bytes": 1111991,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/drawable/img_food_snacks.jpg",
+      "ext": ".jpg",
+      "bytes": 871248,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/font/dm_sans.ttf",
+      "ext": ".ttf",
+      "bytes": 33100,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/font/instrument_serif.ttf",
+      "ext": ".ttf",
+      "bytes": 48484,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/font/jetbrains_mono.ttf",
+      "ext": ".ttf",
+      "bytes": 57404,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/font/manrope.ttf",
+      "ext": ".ttf",
+      "bytes": 36440,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/font/plus_jakarta_sans.ttf",
+      "ext": ".ttf",
+      "bytes": 29468,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "ext": ".xml",
+      "bytes": 273,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "ext": ".xml",
+      "bytes": 273,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "ext": ".png",
+      "bytes": 14519,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "ext": ".png",
+      "bytes": 14562,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "ext": ".png",
+      "bytes": 10963,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "ext": ".png",
+      "bytes": 10826,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "ext": ".png",
+      "bytes": 18706,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "ext": ".png",
+      "bytes": 18965,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "ext": ".png",
+      "bytes": 29312,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "ext": ".png",
+      "bytes": 30195,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "ext": ".png",
+      "bytes": 42752,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "ext": ".png",
+      "bytes": 44926,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "ext": ".xml",
+      "bytes": 379,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/values/firebase_applet_config.xml",
+      "ext": ".xml",
+      "bytes": 323,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "ext": ".xml",
+      "bytes": 921,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "ext": ".xml",
+      "bytes": 155,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "ext": ".xml",
+      "bytes": 211,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "ext": ".xml",
+      "bytes": 450,
+      "category": "android_app"
+    },
+    {
+      "path": "app/src/test/java/com/example/ExampleRobolectricTest.kt",
+      "ext": ".kt",
+      "bytes": 614,
+      "category": "android_test"
+    },
+    {
+      "path": "app/src/test/java/com/example/ExampleUnitTest.kt",
+      "ext": ".kt",
+      "bytes": 325,
+      "category": "android_test"
+    },
+    {
+      "path": "app/src/test/java/com/example/SmartCanteenEndToEndTest.kt",
+      "ext": ".kt",
+      "bytes": 31577,
+      "category": "android_test"
+    },
+    {
+      "path": "app/src/test/java/com/example/SmartCanteenSyncAndSecurityTest.kt",
+      "ext": ".kt",
+      "bytes": 5673,
+      "category": "android_test"
+    },
+    {
+      "path": "app/src/test/resources/robolectric.properties",
+      "ext": ".properties",
+      "bytes": 102,
+      "category": "android_test"
+    },
+    {
+      "path": "audit/BACKEND_AUDIT.md",
+      "ext": ".md",
+      "bytes": 2094,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/CONFLICT_REPORT.md",
+      "ext": ".md",
+      "bytes": 2775,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/DATABASE_SCHEMA.md",
+      "ext": ".md",
+      "bytes": 2412,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/DEPENDENCY_REPORT.md",
+      "ext": ".md",
+      "bytes": 1497,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/DEPLOYMENT_CHECKLIST.md",
+      "ext": ".md",
+      "bytes": 2199,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/ERROR_REPORT.md",
+      "ext": ".md",
+      "bytes": 1597,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/SECURITY_AUDIT.md",
+      "ext": ".md",
+      "bytes": 4097,
+      "category": "audit_report"
+    },
+    {
+      "path": "audit/TEST_REPORT.md",
+      "ext": ".md",
+      "bytes": 1605,
+      "category": "audit_report"
+    },
+    {
+      "path": "backend/DEPLOYMENT.md",
+      "ext": ".md",
+      "bytes": 6757,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/erp_schema_extension.sql",
+      "ext": ".sql",
+      "bytes": 7751,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/migrations/001_production_readiness.sql",
+      "ext": ".sql",
+      "bytes": 7843,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/migrations/002_rbac_upi_slots_ledger.sql",
+      "ext": ".sql",
+      "bytes": 5316,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/migrations/003_security_isolation_conflicts.sql",
+      "ext": ".sql",
+      "bytes": 13810,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/schema.sql",
+      "ext": ".sql",
+      "bytes": 11269,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "backend/seed_84_menu.sql",
+      "ext": ".sql",
+      "bytes": 72319,
+      "category": "supabase_sql"
+    },
+    {
+      "path": "build.gradle.kts",
+      "ext": ".kts",
+      "bytes": 361,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "debug.keystore",
+      "ext": ".keystore",
+      "bytes": 2650,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "debug.keystore.base64",
+      "ext": ".base64",
+      "bytes": 3536,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "firebase-blueprint.json",
+      "ext": ".json",
+      "bytes": 8842,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "firebase.json",
+      "ext": ".json",
+      "bytes": 290,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "firestore.rules",
+      "ext": ".rules",
+      "bytes": 17613,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "firestore.test.js",
+      "ext": ".js",
+      "bytes": 6357,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "gradle.properties",
+      "ext": ".properties",
+      "bytes": 1546,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "ext": ".toml",
+      "bytes": 6979,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "ext": ".jar",
+      "bytes": 46175,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "ext": ".properties",
+      "bytes": 252,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "gradlew",
+      "ext": "(none)",
+      "bytes": 8618,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "metadata.json",
+      "ext": ".json",
+      "bytes": 380,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "package-lock.json",
+      "ext": ".json",
+      "bytes": 85,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "public/assets/aistudio/Screenshot_2026-12-25_230808_d97ba0ec.png",
+      "ext": ".png",
+      "bytes": 111304,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "ext": ".kts",
+      "bytes": 556,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "walkthrough.md",
+      "ext": ".md",
+      "bytes": 5231,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/.env.example",
+      "ext": ".example",
+      "bytes": 946,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/api/_lib/errorAndRateLimit.js",
+      "ext": ".js",
+      "bytes": 4386,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/_lib/stateMachines.js",
+      "ext": ".js",
+      "bytes": 7071,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/_lib/supabaseServer.js",
+      "ext": ".js",
+      "bytes": 5457,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/health.js",
+      "ext": ".js",
+      "bytes": 2536,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/menu.js",
+      "ext": ".js",
+      "bytes": 2635,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/orders.js",
+      "ext": ".js",
+      "bytes": 721,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/orders/checkout.js",
+      "ext": ".js",
+      "bytes": 14493,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/orders/track.js",
+      "ext": ".js",
+      "bytes": 4914,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/api/payments/webhook.js",
+      "ext": ".js",
+      "bytes": 9201,
+      "category": "serverless_api"
+    },
+    {
+      "path": "website/index.html",
+      "ext": ".html",
+      "bytes": 1928,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/package-lock.json",
+      "ext": ".json",
+      "bytes": 102138,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/package.json",
+      "ext": ".json",
+      "bytes": 806,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/postcss.config.js",
+      "ext": ".js",
+      "bytes": 81,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/public/assets/payment/upi_qr.png",
+      "ext": ".png",
+      "bytes": 111304,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/public/favicon.svg",
+      "ext": ".svg",
+      "bytes": 386,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/public/manifest.json",
+      "ext": ".json",
+      "bytes": 443,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/public/robots.txt",
+      "ext": ".txt",
+      "bytes": 209,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/public/sitemap.xml",
+      "ext": ".xml",
+      "bytes": 518,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/README.md",
+      "ext": ".md",
+      "bytes": 703,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/scripts/generateFoodManifests.mjs",
+      "ext": ".mjs",
+      "bytes": 2782,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/scripts/generateRepoArtifacts.mjs",
+      "ext": ".mjs",
+      "bytes": 6394,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/scripts/generateSupabaseSeed.mjs",
+      "ext": ".mjs",
+      "bytes": 7787,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/scripts/migrateToSupabase.mjs",
+      "ext": ".mjs",
+      "bytes": 6617,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/scripts/runAuditTests.mjs",
+      "ext": ".mjs",
+      "bytes": 7935,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/scripts/runDeepAuditSuite.mjs",
+      "ext": ".mjs",
+      "bytes": 14916,
+      "category": "tooling_script"
+    },
+    {
+      "path": "website/src/App.tsx",
+      "ext": ".tsx",
+      "bytes": 19857,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/components/LegalAndNotFound.tsx",
+      "ext": ".tsx",
+      "bytes": 7545,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/components/MotionPrimitives.tsx",
+      "ext": ".tsx",
+      "bytes": 6583,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/components/PageMeta.tsx",
+      "ext": ".tsx",
+      "bytes": 1194,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/data/referenceMenu.ts",
+      "ext": ".ts",
+      "bytes": 13833,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/erp/biEngine.ts",
+      "ext": ".ts",
+      "bytes": 7543,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpAccountingView.tsx",
+      "ext": ".tsx",
+      "bytes": 17072,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpBiAssistantView.tsx",
+      "ext": ".tsx",
+      "bytes": 4078,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpDashboardView.tsx",
+      "ext": ".tsx",
+      "bytes": 7677,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpGstView.tsx",
+      "ext": ".tsx",
+      "bytes": 15188,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpInventoryCostingView.tsx",
+      "ext": ".tsx",
+      "bytes": 11816,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpPosView.tsx",
+      "ext": ".tsx",
+      "bytes": 18550,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/components/ErpReconciliationView.tsx",
+      "ext": ".tsx",
+      "bytes": 6422,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/erpSeed.ts",
+      "ext": ".ts",
+      "bytes": 15934,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/erpStore.ts",
+      "ext": ".ts",
+      "bytes": 18104,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/gstEngine.ts",
+      "ext": ".ts",
+      "bytes": 5468,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/erp/types.ts",
+      "ext": ".ts",
+      "bytes": 4141,
+      "category": "web_erp"
+    },
+    {
+      "path": "website/src/lib/supabase.ts",
+      "ext": ".ts",
+      "bytes": 883,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/main.tsx",
+      "ext": ".tsx",
+      "bytes": 522,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/CartPage.tsx",
+      "ext": ".tsx",
+      "bytes": 9714,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/ChatOrderPage.tsx",
+      "ext": ".tsx",
+      "bytes": 11438,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/DishDetailPage.tsx",
+      "ext": ".tsx",
+      "bytes": 14175,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/ErpWorkspacePage.tsx",
+      "ext": ".tsx",
+      "bytes": 7622,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/MenuPage.tsx",
+      "ext": ".tsx",
+      "bytes": 22480,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/PaymentPage.tsx",
+      "ext": ".tsx",
+      "bytes": 8816,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/StudioCatalogPage.tsx",
+      "ext": ".tsx",
+      "bytes": 8806,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/pages/TrackOrderPage.tsx",
+      "ext": ".tsx",
+      "bytes": 6576,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/services/canteenApi.ts",
+      "ext": ".ts",
+      "bytes": 6014,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/services/chatAssistantEngine.ts",
+      "ext": ".ts",
+      "bytes": 13180,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/stores/cartStore.ts",
+      "ext": ".ts",
+      "bytes": 4278,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/studio/assetLoader.ts",
+      "ext": ".ts",
+      "bytes": 1736,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/FoodConstructionStage.tsx",
+      "ext": ".tsx",
+      "bytes": 11477,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/foodRegistry.ts",
+      "ext": ".ts",
+      "bytes": 43970,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/FoodStudioModal.tsx",
+      "ext": ".tsx",
+      "bytes": 12262,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/FoodStudioShowcase.tsx",
+      "ext": ".tsx",
+      "bytes": 5967,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/layerRenderer.tsx",
+      "ext": ".tsx",
+      "bytes": 24671,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/studio/types.ts",
+      "ext": ".ts",
+      "bytes": 2408,
+      "category": "web_food_studio"
+    },
+    {
+      "path": "website/src/styles/index.css",
+      "ext": ".css",
+      "bytes": 3177,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/types/canteen.ts",
+      "ext": ".ts",
+      "bytes": 3784,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/src/vite-env.d.ts",
+      "ext": ".ts",
+      "bytes": 38,
+      "category": "web_customer"
+    },
+    {
+      "path": "website/tailwind.config.js",
+      "ext": ".js",
+      "bytes": 997,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/tsconfig.json",
+      "ext": ".json",
+      "bytes": 409,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/tsconfig.tsbuildinfo",
+      "ext": ".tsbuildinfo",
+      "bytes": 1286,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/vercel.json",
+      "ext": ".json",
+      "bytes": 779,
+      "category": "config_or_docs"
+    },
+    {
+      "path": "website/vite.config.ts",
+      "ext": ".ts",
+      "bytes": 243,
+      "category": "config_or_docs"
+    }
+  ],
+  "foodAssetFileCount": 90
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "vadapav__butter",
+  "menuItemId": "vd_01",
+  "variantLabel": "Butter",
+  "variantDeltaInr": 5,
+  "slug": "butter",
+  "templateId": "vadapav",
+  "categoryDisplay": "Vadapav",
+  "name": "Butter Vadapav",
+  "basePriceInr": 35,
+  "priceInr": 40,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt"
+  ],
+  "cookingLabel": "Butter melting on warm pav",
+  "accentColor": "#FF6B35",
+  "stageBackground": "#FFF2E2",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#E3A44E",
+      "accent": "#FFF1D4",
+      "offsetY": 78,
+      "assembledY": 32,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Garlic Chutney",
+      "kind": "chutney_spread",
+      "color": "#3D8C40",
+      "accent": "#C73F2D",
+      "offsetY": 38,
+      "assembledY": 12,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "vada",
+      "label": "Golden Batata Vada",
+      "kind": "batata_vada",
+      "color": "#C67B28",
+      "accent": "#E9B949",
+      "offsetY": 0,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "butter",
+      "label": "Warm Butter",
+      "kind": "butter_pat",
+      "color": "#F8D45C",
+      "accent": "#FFF0A5",
+      "offsetY": -32,
+      "assembledY": -16,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#D48A2D",
+      "accent": "#FFF0CC",
+      "offsetY": -94,
+      "assembledY": -40,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Split pav",
+    "Apply chutney",
+    "Drop vada",
+    "Melt butter",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/vadapav/butter",
+    "configJson": "/assets/food/vadapav/butter/config.json",
+    "thumbnail": "/assets/food/vadapav/butter/thumbnail.webp",
+    "hero": "/assets/food/vadapav/butter/hero.webp",
+    "assembled": "/assets/food/vadapav/butter/assembled.webp",
+    "exploded": "/assets/food/vadapav/butter/exploded.webp",
+    "modelGlb": "/assets/food/vadapav/butter/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": true,
+    "cheese": false,
+    "mayo": false
+  }
+}

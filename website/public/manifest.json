@@ -1,0 +1,17 @@
+{
+  "name": "smartcanteen. — Swaminarayan University",
+  "short_name": "smartcanteen.",
+  "description": "Fresh food. Smarter service. Campus QR pre-ordering with live kitchen tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF5E3",
+  "theme_color": "#153F32",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "pulav__veg-paneer-pulav",
+  "menuItemId": "pl_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "veg-paneer-pulav",
+  "templateId": "pulav",
+  "categoryDisplay": "Pulav",
+  "name": "Veg Paneer Pulav",
+  "basePriceInr": 120,
+  "priceInr": 120,
+  "prepMinutes": 9,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam",
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Steamed pulav topped with paneer",
+  "accentColor": "#3E8E41",
+  "stageBackground": "#F4F7E6",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Bowl",
+      "kind": "wok_bowl",
+      "color": "#34302C",
+      "accent": "#595149",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "rice",
+      "label": "Fragrant Basmati Rice",
+      "kind": "pulav_rice",
+      "color": "#F2E2B6",
+      "accent": "#D9C082",
+      "offsetY": 16,
+      "assembledY": 4,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "vegs",
+      "label": "Garden Peas & Carrots",
+      "kind": "pulav_vegs",
+      "color": "#3B9444",
+      "accent": "#E66B2C",
+      "offsetY": -18,
+      "assembledY": -6,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "paneer",
+      "label": "Golden Paneer Cubes",
+      "kind": "paneer_cubes",
+      "color": "#FFF2D1",
+      "accent": "#D2923E",
+      "offsetY": -54,
+      "assembledY": -18,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Warm bowl",
+    "Pour basmati rice",
+    "Fold garden veggies",
+    "Place golden paneer"
+  ],
+  "assets": {
+    "dir": "/assets/food/pulav/veg-paneer-pulav",
+    "configJson": "/assets/food/pulav/veg-paneer-pulav/config.json",
+    "thumbnail": "/assets/food/pulav/veg-paneer-pulav/thumbnail.webp",
+    "hero": "/assets/food/pulav/veg-paneer-pulav/hero.webp",
+    "assembled": "/assets/food/pulav/veg-paneer-pulav/assembled.webp",
+    "exploded": "/assets/food/pulav/veg-paneer-pulav/exploded.webp",
+    "modelGlb": "/assets/food/pulav/veg-paneer-pulav/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "hasPaneer": true
+  }
+}

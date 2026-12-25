@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sc-forest: #153F32;
+    --sc-lime: #C9F45B;
+    --sc-cream: #FFF5E3;
+    --sc-ink: #17231F;
+    --sc-tint: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--sc-cream);
+  }
+
+  body {
+    background-color: var(--sc-cream);
+    color: var(--sc-ink);
+    font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #153F32;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth sunset scroll background shift (subtle, non-distracting) */
+.sunset-canvas {
+  background: linear-gradient(
+    180deg,
+    #FFF5E3 0%,
+    #FFF2DC 42%,
+    #FBF0D9 78%,
+    #F6ECD7 100%
+  );
+}
+
+/* Restrained liquid glass chrome */
+.liquid-glass {
+  background: rgba(255, 245, 227, 0.84);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+
+.liquid-glass-dark {
+  background: rgba(21, 63, 50, 0.92);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+}
+
+/* Desktop pointer spotlight (no-op on touch screens) */
+.spotlight-surface {
+  position: relative;
+  overflow: hidden;
+}
+.spotlight-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 260ms ease;
+  background: radial-gradient(
+    360px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(201, 244, 91, 0.2),
+    transparent 60%
+  );
+}
+@media (hover: hover) and (pointer: fine) {
+  .spotlight-surface:hover::before {
+    opacity: 1;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #F2E5CC 25%, #FFF8EC 50%, #F2E5CC 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.35s ease-in-out infinite;
+}
+
+@keyframes steamRise {
+  0% { transform: translateY(6px) scaleX(0.95); opacity: 0; }
+  40% { opacity: 0.55; }
+  100% { transform: translateY(-22px) scaleX(1.1); opacity: 0; }
+}
+.animate-steam-1 { animation: steamRise 2.4s ease-in-out infinite; }
+.animate-steam-2 { animation: steamRise 2.8s ease-in-out 0.6s infinite; }
+.animate-steam-3 { animation: steamRise 2.2s ease-in-out 1.1s infinite; }
+
+@keyframes rippleRing {
+  0% { transform: scale(0.75); opacity: 0.55; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+.animate-ripple {
+  animation: rippleRing 2.6s ease-out infinite;
+}
+
+/* Lenis utility rules */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .skeleton-shimmer,
+  .animate-steam-1,
+  .animate-steam-2,
+  .animate-steam-3,
+  .animate-ripple {
+    animation: none;
+    opacity: 0.35;
+  }
+  .spotlight-surface::before {
+    display: none;
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "generatedAt": "2026-12-25T19:11:09.395Z",
+  "scope": "website/src and website/api",
+  "nodeCount": 48,
+  "edgeCount": 117,
+  "circularDependencyCount": 0,
+  "circularDependencies": [],
+  "nodes": [
+    {
+      "id": "website/api/_lib/errorAndRateLimit.js",
+      "category": "serverless_api",
+      "bytes": 4386
+    },
+    {
+      "id": "website/api/_lib/stateMachines.js",
+      "category": "serverless_api",
+      "bytes": 7071
+    },
+    {
+      "id": "website/api/_lib/supabaseServer.js",
+      "category": "serverless_api",
+      "bytes": 5457
+    },
+    {
+      "id": "website/api/health.js",
+      "category": "serverless_api",
+      "bytes": 2536
+    },
+    {
+      "id": "website/api/menu.js",
+      "category": "serverless_api",
+      "bytes": 2635
+    },
+    {
+      "id": "website/api/orders.js",
+      "category": "serverless_api",
+      "bytes": 721
+    },
+    {
+      "id": "website/api/orders/checkout.js",
+      "category": "serverless_api",
+      "bytes": 14493
+    },
+    {
+      "id": "website/api/orders/track.js",
+      "category": "serverless_api",
+      "bytes": 4914
+    },
+    {
+      "id": "website/api/payments/webhook.js",
+      "category": "serverless_api",
+      "bytes": 9201
+    },
+    {
+      "id": "website/src/App.tsx",
+      "category": "web_customer",
+      "bytes": 19857
+    },
+    {
+      "id": "website/src/components/LegalAndNotFound.tsx",
+      "category": "web_customer",
+      "bytes": 7545
+    },
+    {
+      "id": "website/src/components/MotionPrimitives.tsx",
+      "category": "web_customer",
+      "bytes": 6583
+    },
+    {
+      "id": "website/src/components/PageMeta.tsx",
+      "category": "web_customer",
+      "bytes": 1194
+    },
+    {
+      "id": "website/src/data/referenceMenu.ts",
+      "category": "web_customer",
+      "bytes": 13833
+    },
+    {
+      "id": "website/src/erp/biEngine.ts",
+      "category": "web_erp",
+      "bytes": 7543
+    },
+    {
+      "id": "website/src/erp/components/ErpAccountingView.tsx",
+      "category": "web_erp",
+      "bytes": 17072
+    },
+    {
+      "id": "website/src/erp/components/ErpBiAssistantView.tsx",
+      "category": "web_erp",
+      "bytes": 4078
+    },
+    {
+      "id": "website/src/erp/components/ErpDashboardView.tsx",
+      "category": "web_erp",
+      "bytes": 7677
+    },
+    {
+      "id": "website/src/erp/components/ErpGstView.tsx",
+      "category": "web_erp",
+      "bytes": 15188
+    },
+    {
+      "id": "website/src/erp/components/ErpInventoryCostingView.tsx",
+      "category": "web_erp",
+      "bytes": 11816
+    },
+    {
+      "id": "website/src/erp/components/ErpPosView.tsx",
+      "category": "web_erp",
+      "bytes": 18550
+    },
+    {
+      "id": "website/src/erp/components/ErpReconciliationView.tsx",
+      "category": "web_erp",
+      "bytes": 6422
+    },
+    {
+      "id": "website/src/erp/erpSeed.ts",
+      "category": "web_erp",
+      "bytes": 15934
+    },
+    {
+      "id": "website/src/erp/erpStore.ts",
+      "category": "web_erp",
+      "bytes": 18104
+    },
+    {
+      "id": "website/src/erp/gstEngine.ts",
+      "category": "web_erp",
+      "bytes": 5468
+    },
+    {
+      "id": "website/src/erp/types.ts",
+      "category": "web_erp",
+      "bytes": 4141
+    },
+    {
+      "id": "website/src/lib/supabase.ts",
+      "category": "web_customer",
+      "bytes": 883
+    },
+    {
+      "id": "website/src/main.tsx",
+      "category": "web_customer",
+      "bytes": 522
+    },
+    {
+      "id": "website/src/pages/CartPage.tsx",
+      "category": "web_customer",
+      "bytes": 9714
+    },
+    {
+      "id": "website/src/pages/ChatOrderPage.tsx",
+      "category": "web_customer",
+      "bytes": 11438
+    },
+    {
+      "id": "website/src/pages/DishDetailPage.tsx",
+      "category": "web_customer",
+      "bytes": 14175
+    },
+    {
+      "id": "website/src/pages/ErpWorkspacePage.tsx",
+      "category": "web_customer",
+      "bytes": 7622
+    },
+    {
+      "id": "website/src/pages/MenuPage.tsx",
+      "category": "web_customer",
+      "bytes": 22480
+    },
+    {
+      "id": "website/src/pages/PaymentPage.tsx",
+      "category": "web_customer",
+      "bytes": 8816
+    },
+    {
+      "id": "website/src/pages/StudioCatalogPage.tsx",
+      "category": "web_customer",
+      "bytes": 8806
+    },
+    {
+      "id": "website/src/pages/TrackOrderPage.tsx",
+      "category": "web_customer",
+      "bytes": 6576
+    },
+    {
+      "id": "website/src/services/canteenApi.ts",
+      "category": "web_customer",
+      "bytes": 6014
+    },
+    {
+      "id": "website/src/services/chatAssistantEngine.ts",
+      "category": "web_customer",
+      "bytes": 13180
+    },
+    {
+      "id": "website/src/stores/cartStore.ts",
+      "category": "web_customer",
+      "bytes": 4278
+    },
+    {
+      "id": "website/src/studio/assetLoader.ts",
+      "category": "web_food_studio",
+      "bytes": 1736
+    },
+    {
+      "id": "website/src/studio/FoodConstructionStage.tsx",
+      "category": "web_food_studio",
+      "bytes": 11477
+    },
+    {
+      "id": "website/src/studio/foodRegistry.ts",
+      "category": "web_food_studio",
+      "bytes": 43970
+    },
+    {
+      "id": "website/src/studio/FoodStudioModal.tsx",
+      "category": "web_food_studio",
+      "bytes": 12262
+    },
+    {
+      "id": "website/src/studio/FoodStudioShowcase.tsx",
+      "category": "web_food_studio",
+      "bytes": 5967
+    },
+    {
+      "id": "website/src/studio/layerRenderer.tsx",
+      "category": "web_food_studio",
+      "bytes": 24671
+    },
+    {
+      "id": "website/src/studio/types.ts",
+      "category": "web_food_studio",
+      "bytes": 2408
+    },
+    {
+      "id": "website/src/types/canteen.ts",
+      "category": "web_customer",
+      "bytes": 3784
+    },
+    {
+      "id": "website/src/vite-env.d.ts",
+      "category": "web_customer",
+      "bytes": 38
+    }
+  ],
+  "edges": [
+    {
+      "from": "website/api/health.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/health.js",
+      "to": "website/api/_lib/errorAndRateLimit.js"
+    },
+    {
+      "from": "website/api/menu.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/menu.js",
+      "to": "website/api/_lib/errorAndRateLimit.js"
+    },
+    {
+      "from": "website/api/orders.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/orders/checkout.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/orders/checkout.js",
+      "to": "website/api/_lib/errorAndRateLimit.js"
+    },
+    {
+      "from": "website/api/orders/track.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/orders/track.js",
+      "to": "website/api/_lib/errorAndRateLimit.js"
+    },
+    {
+      "from": "website/api/payments/webhook.js",
+      "to": "website/api/_lib/supabaseServer.js"
+    },
+    {
+      "from": "website/api/payments/webhook.js",
+      "to": "website/api/_lib/errorAndRateLimit.js"
+    },
+    {
+      "from": "website/api/payments/webhook.js",
+      "to": "website/api/_lib/stateMachines.js"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/services/canteenApi.ts"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/MenuPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/DishDetailPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/StudioCatalogPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/ChatOrderPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/CartPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/PaymentPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/TrackOrderPage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/studio/FoodStudioModal.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/pages/ErpWorkspacePage.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/components/LegalAndNotFound.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/components/PageMeta.tsx"
+    },
+    {
+      "from": "website/src/App.tsx",
+      "to": "website/src/components/MotionPrimitives.tsx"
+    },
+    {
+      "from": "website/src/data/referenceMenu.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/data/referenceMenu.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/erp/biEngine.ts",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/biEngine.ts",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpAccountingView.tsx",
+      "to": "website/src/erp/erpSeed.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpAccountingView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpAccountingView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpAccountingView.tsx",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpBiAssistantView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpBiAssistantView.tsx",
+      "to": "website/src/erp/biEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpDashboardView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpDashboardView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpGstView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpGstView.tsx",
+      "to": "website/src/erp/erpSeed.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpGstView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpGstView.tsx",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpInventoryCostingView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpInventoryCostingView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpPosView.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpPosView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpPosView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpPosView.tsx",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpReconciliationView.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/erp/components/ErpReconciliationView.tsx",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/erpSeed.ts",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/erp/erpSeed.ts",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/erpSeed.ts",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/erpStore.ts",
+      "to": "website/src/erp/erpSeed.ts"
+    },
+    {
+      "from": "website/src/erp/erpStore.ts",
+      "to": "website/src/erp/gstEngine.ts"
+    },
+    {
+      "from": "website/src/erp/erpStore.ts",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/erp/gstEngine.ts",
+      "to": "website/src/erp/types.ts"
+    },
+    {
+      "from": "website/src/main.tsx",
+      "to": "website/src/App.tsx"
+    },
+    {
+      "from": "website/src/pages/CartPage.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/pages/CartPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/pages/CartPage.tsx",
+      "to": "website/src/components/MotionPrimitives.tsx"
+    },
+    {
+      "from": "website/src/pages/ChatOrderPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/pages/ChatOrderPage.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/pages/ChatOrderPage.tsx",
+      "to": "website/src/services/chatAssistantEngine.ts"
+    },
+    {
+      "from": "website/src/pages/ChatOrderPage.tsx",
+      "to": "website/src/studio/FoodStudioModal.tsx"
+    },
+    {
+      "from": "website/src/pages/DishDetailPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/pages/DishDetailPage.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/pages/DishDetailPage.tsx",
+      "to": "website/src/components/MotionPrimitives.tsx"
+    },
+    {
+      "from": "website/src/pages/DishDetailPage.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/erpStore.ts"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpDashboardView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpPosView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpGstView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpAccountingView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpInventoryCostingView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpReconciliationView.tsx"
+    },
+    {
+      "from": "website/src/pages/ErpWorkspacePage.tsx",
+      "to": "website/src/erp/components/ErpBiAssistantView.tsx"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/data/referenceMenu.ts"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/studio/FoodStudioModal.tsx"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/studio/FoodStudioShowcase.tsx"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/pages/MenuPage.tsx",
+      "to": "website/src/components/MotionPrimitives.tsx"
+    },
+    {
+      "from": "website/src/pages/PaymentPage.tsx",
+      "to": "website/src/lib/supabase.ts"
+    },
+    {
+      "from": "website/src/pages/PaymentPage.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/pages/PaymentPage.tsx",
+      "to": "website/src/services/canteenApi.ts"
+    },
+    {
+      "from": "website/src/pages/PaymentPage.tsx",
+      "to": "website/src/components/MotionPrimitives.tsx"
+    },
+    {
+      "from": "website/src/pages/StudioCatalogPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/pages/StudioCatalogPage.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/pages/StudioCatalogPage.tsx",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/pages/TrackOrderPage.tsx",
+      "to": "website/src/services/canteenApi.ts"
+    },
+    {
+      "from": "website/src/pages/TrackOrderPage.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/services/canteenApi.ts",
+      "to": "website/src/data/referenceMenu.ts"
+    },
+    {
+      "from": "website/src/services/canteenApi.ts",
+      "to": "website/src/lib/supabase.ts"
+    },
+    {
+      "from": "website/src/services/canteenApi.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/services/chatAssistantEngine.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/stores/cartStore.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/stores/cartStore.ts",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/studio/assetLoader.ts",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/studio/assetLoader.ts",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/studio/FoodConstructionStage.tsx",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/studio/FoodConstructionStage.tsx",
+      "to": "website/src/studio/layerRenderer.tsx"
+    },
+    {
+      "from": "website/src/studio/foodRegistry.ts",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/studio/assetLoader.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioModal.tsx",
+      "to": "website/src/studio/FoodConstructionStage.tsx"
+    },
+    {
+      "from": "website/src/studio/FoodStudioShowcase.tsx",
+      "to": "website/src/types/canteen.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioShowcase.tsx",
+      "to": "website/src/stores/cartStore.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioShowcase.tsx",
+      "to": "website/src/studio/foodRegistry.ts"
+    },
+    {
+      "from": "website/src/studio/FoodStudioShowcase.tsx",
+      "to": "website/src/studio/FoodConstructionStage.tsx"
+    },
+    {
+      "from": "website/src/studio/FoodStudioShowcase.tsx",
+      "to": "website/src/studio/types.ts"
+    },
+    {
+      "from": "website/src/studio/layerRenderer.tsx",
+      "to": "website/src/studio/types.ts"
+    }
+  ]
+}

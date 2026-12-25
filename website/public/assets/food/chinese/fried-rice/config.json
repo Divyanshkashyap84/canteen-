@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chinese__fried-rice",
+  "menuItemId": "cn_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "fried-rice",
+  "templateId": "chinese",
+  "categoryDisplay": "Chinese",
+  "name": "Fried Rice",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 9,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "wok_toss",
+    "steam"
+  ],
+  "cookingLabel": "High-flame wok tossing & glaze",
+  "accentColor": "#C4452B",
+  "stageBackground": "#FCECE4",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Wok Bowl",
+      "kind": "wok_bowl",
+      "color": "#242320",
+      "accent": "#44413B",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "main",
+      "label": "Wok Fried Rice",
+      "kind": "chinese_rice",
+      "color": "#E3C37A",
+      "accent": "#B85A26",
+      "offsetY": -10,
+      "assembledY": -4,
+      "motion": "toss",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veggies",
+      "label": "Peppers & Spring Onion",
+      "kind": "wok_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94B38",
+      "offsetY": -48,
+      "assembledY": -18,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Heat wok bowl",
+    "Toss main dish",
+    "Add crunchy veggies"
+  ],
+  "assets": {
+    "dir": "/assets/food/chinese/fried-rice",
+    "configJson": "/assets/food/chinese/fried-rice/config.json",
+    "thumbnail": "/assets/food/chinese/fried-rice/thumbnail.webp",
+    "hero": "/assets/food/chinese/fried-rice/hero.webp",
+    "assembled": "/assets/food/chinese/fried-rice/assembled.webp",
+    "exploded": "/assets/food/chinese/fried-rice/exploded.webp",
+    "modelGlb": "/assets/food/chinese/fried-rice/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "style": "rice",
+    "gravy": false,
+    "hasPaneer": false
+  }
+}

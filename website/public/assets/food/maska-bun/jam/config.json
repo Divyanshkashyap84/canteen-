@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "maska-bun__jam",
+  "menuItemId": "mb_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "jam",
+  "templateId": "maska-bun",
+  "categoryDisplay": "Maska Bun",
+  "name": "Jam Maska Bun",
+  "basePriceInr": 40,
+  "priceInr": 40,
+  "prepMinutes": 3,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt"
+  ],
+  "cookingLabel": "Butter & sweet jam glaze",
+  "accentColor": "#C82A4D",
+  "stageBackground": "#FDEAEF",
+  "hasSteam": false,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "bun_bot",
+      "label": "Soft Bakery Bun",
+      "kind": "maska_bottom",
+      "color": "#E5AD60",
+      "accent": "#FFF1D6",
+      "offsetY": 68,
+      "assembledY": 28,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "butter",
+      "label": "Whipped Salted Butter",
+      "kind": "butter_spread",
+      "color": "#FBE07B",
+      "accent": "#FFF6C8",
+      "offsetY": 20,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "jam",
+      "label": "Mixed-Fruit Jam",
+      "kind": "jam_spread",
+      "color": "#C82A4D",
+      "accent": "#EE6078",
+      "offsetY": -16,
+      "assembledY": -6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "bun_top",
+      "label": "Glazed Bun Top",
+      "kind": "maska_top",
+      "color": "#D8923A",
+      "accent": "#FDEAC4",
+      "offsetY": -80,
+      "assembledY": -32,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Slice bakery bun",
+    "Spread whipped butter",
+    "Layer fruit jam",
+    "Close bun"
+  ],
+  "assets": {
+    "dir": "/assets/food/maska-bun/jam",
+    "configJson": "/assets/food/maska-bun/jam/config.json",
+    "thumbnail": "/assets/food/maska-bun/jam/thumbnail.webp",
+    "hero": "/assets/food/maska-bun/jam/hero.webp",
+    "assembled": "/assets/food/maska-bun/jam/assembled.webp",
+    "exploded": "/assets/food/maska-bun/jam/exploded.webp",
+    "modelGlb": "/assets/food/maska-bun/jam/model.glb",
+    "fallbackPhoto": "/assets/food/beverages.jpg"
+  },
+  "visualFlags": {
+    "jam": true,
+    "choco": false
+  }
+}

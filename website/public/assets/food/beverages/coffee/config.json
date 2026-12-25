@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "beverages__coffee",
+  "menuItemId": "bv_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "coffee",
+  "templateId": "beverages",
+  "categoryDisplay": "Beverages",
+  "name": "Coffee",
+  "basePriceInr": 20,
+  "priceInr": 20,
+  "prepMinutes": 3,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "liquid_pour",
+    "steam"
+  ],
+  "cookingLabel": "Frothy Coffee Pouring",
+  "accentColor": "#5C3A21",
+  "stageBackground": "#F3ECE5",
+  "hasSteam": true,
+  "servingVessel": "cup",
+  "layers": [
+    {
+      "id": "cup",
+      "label": "Campus Hot Cup",
+      "kind": "cup_vessel",
+      "color": "#FFFDF8",
+      "accent": "#D6C7B5",
+      "offsetY": 66,
+      "assembledY": 20,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "liquid",
+      "label": "Rich Brewed Coffee",
+      "kind": "cup_liquid",
+      "color": "#5C3A21",
+      "accent": "#E8D5C2",
+      "offsetY": 4,
+      "assembledY": -2,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "froth",
+      "label": "Velvet Coffee Froth",
+      "kind": "cup_froth",
+      "color": "#E8D5C2",
+      "accent": "#FFFFFF",
+      "offsetY": -42,
+      "assembledY": -20,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "steam",
+      "label": "Aromatic Steam",
+      "kind": "steam_wisps",
+      "color": "#D6CEC4",
+      "offsetY": -80,
+      "assembledY": -48,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Set warm cup",
+    "Pour hot coffee",
+    "Settle crema/froth",
+    "Rising fresh steam"
+  ],
+  "assets": {
+    "dir": "/assets/food/beverages/coffee",
+    "configJson": "/assets/food/beverages/coffee/config.json",
+    "thumbnail": "/assets/food/beverages/coffee/thumbnail.webp",
+    "hero": "/assets/food/beverages/coffee/hero.webp",
+    "assembled": "/assets/food/beverages/coffee/assembled.webp",
+    "exploded": "/assets/food/beverages/coffee/exploded.webp",
+    "modelGlb": "/assets/food/beverages/coffee/model.glb",
+    "fallbackPhoto": "/assets/food/beverages.jpg"
+  },
+  "visualFlags": {
+    "beverage": "coffee"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "paratha__paneer",
+  "menuItemId": "pr_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "paneer",
+  "templateId": "paratha",
+  "categoryDisplay": "Paratha",
+  "name": "Paneer Paratha",
+  "basePriceInr": 110,
+  "priceInr": 110,
+  "prepMinutes": 10,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "tawa_sear",
+    "butter_melt"
+  ],
+  "cookingLabel": "Stuffed, rolled & seared golden on tawa",
+  "accentColor": "#C27428",
+  "stageBackground": "#FFF0DD",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "dough",
+      "label": "Whole-Wheat Dough Base",
+      "kind": "paratha_disc",
+      "color": "#DDA85E",
+      "accent": "#9E6123",
+      "offsetY": 52,
+      "assembledY": 16,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "stuff",
+      "label": "Herb Paneer Stuffing",
+      "kind": "stuffing_ring",
+      "color": "#FFF2D0",
+      "accent": "#4C9A45",
+      "offsetY": 0,
+      "assembledY": 2,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "top",
+      "label": "Flattened Tawa Layer",
+      "kind": "paratha_top",
+      "color": "#CF8D3D",
+      "accent": "#7E4512",
+      "offsetY": -48,
+      "assembledY": -10,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "butter",
+      "label": "Warm Butter Pat",
+      "kind": "butter_pat",
+      "color": "#F8D45C",
+      "accent": "#FFF2B2",
+      "offsetY": -78,
+      "assembledY": -22,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Roll wheat dough",
+    "Pack rich stuffing",
+    "Seal & sear golden",
+    "Top with butter pat"
+  ],
+  "assets": {
+    "dir": "/assets/food/paratha/paneer",
+    "configJson": "/assets/food/paratha/paneer/config.json",
+    "thumbnail": "/assets/food/paratha/paneer/thumbnail.webp",
+    "hero": "/assets/food/paratha/paneer/hero.webp",
+    "assembled": "/assets/food/paratha/paneer/assembled.webp",
+    "exploded": "/assets/food/paratha/paneer/exploded.webp",
+    "modelGlb": "/assets/food/paratha/paneer/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "aloo": false,
+    "cheese": false,
+    "paneer": true
+  }
+}

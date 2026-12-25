@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chinese__manchurian-gravy",
+  "menuItemId": "cn_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "manchurian-gravy",
+  "templateId": "chinese",
+  "categoryDisplay": "Chinese",
+  "name": "Manchurian Gravy",
+  "basePriceInr": 110,
+  "priceInr": 110,
+  "prepMinutes": 10,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "wok_toss",
+    "steam"
+  ],
+  "cookingLabel": "High-flame wok tossing & glaze",
+  "accentColor": "#C4452B",
+  "stageBackground": "#FCECE4",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Wok Bowl",
+      "kind": "wok_bowl",
+      "color": "#242320",
+      "accent": "#44413B",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "gravy",
+      "label": "Rich Soy Gravy",
+      "kind": "gravy_pool",
+      "color": "#5A2C16",
+      "accent": "#9E4B23",
+      "offsetY": 18,
+      "assembledY": 6,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "main",
+      "label": "Veg Manchurian",
+      "kind": "chinese_manchurian",
+      "color": "#7D3E1C",
+      "accent": "#B85A26",
+      "offsetY": -10,
+      "assembledY": -4,
+      "motion": "toss",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veggies",
+      "label": "Peppers & Spring Onion",
+      "kind": "wok_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94B38",
+      "offsetY": -48,
+      "assembledY": -18,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "manch_top",
+      "label": "Crispy Manchurian Balls",
+      "kind": "manchurian_balls",
+      "color": "#703418",
+      "accent": "#A8572A",
+      "offsetY": -74,
+      "assembledY": -22,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Heat wok bowl",
+    "Simmer sauce",
+    "Toss main dish",
+    "Add crunchy veggies",
+    "Top with manchurian"
+  ],
+  "assets": {
+    "dir": "/assets/food/chinese/manchurian-gravy",
+    "configJson": "/assets/food/chinese/manchurian-gravy/config.json",
+    "thumbnail": "/assets/food/chinese/manchurian-gravy/thumbnail.webp",
+    "hero": "/assets/food/chinese/manchurian-gravy/hero.webp",
+    "assembled": "/assets/food/chinese/manchurian-gravy/assembled.webp",
+    "exploded": "/assets/food/chinese/manchurian-gravy/exploded.webp",
+    "modelGlb": "/assets/food/chinese/manchurian-gravy/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "style": "manchurian",
+    "gravy": true,
+    "hasPaneer": false
+  }
+}

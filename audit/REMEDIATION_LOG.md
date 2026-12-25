@@ -1,0 +1,16 @@
+# Smart Canteen — Remediation Log
+
+| ID | Severity | Location | Finding | Remediation | Regression Test | Status |
+|---|---|---|---|---|---|---|
+| REM-01 | High | `website/api/payments/webhook.js:48` | HMAC verified against re-stringified JSON instead of raw request body | Verify `req.rawBody` / string body when available before fallback | `runDeepAuditSuite.mjs` (`WEBHOOK_SECURITY`) | Fixed and Retested |
+| REM-02 | High | `website/api/payments/webhook.js:167` | Late webhook unconditionally overwrote `order_status` back to `CONFIRMED` | Added `resolveOrderStatusAfterPaymentWebhook()` state-machine guard + `LATE_WEBHOOK_FLAGGED` audit event | `runDeepAuditSuite.mjs` (`STATE_MACHINE`) | Fixed and Retested |
+| REM-03 | High | `website/api/payments/webhook.js` | No cumulative refund cap check for `REFUNDED`/`REFUND_PENDING` webhook events | Added `canProcessRefund()` enforcing `alreadyRefunded + requested <= captured` | `runDeepAuditSuite.mjs` (`PROPERTY_REFUND`) | Fixed and Retested |
+| REM-04 | High | `website/api/orders/checkout.js:68` | Transient idempotency lookup error silently continued to create order | Fail closed with HTTP `503 NETWORK_ERROR` so retries stay duplicate-safe | Code trace verified | Fixed and Retested |
+| REM-05 | High | `website/api/orders/checkout.js:233` | Slot reservation happened after `POST orders`, risking orphan orders under peak load | Moved `reserve_pickup_slot_atomic` RPC call **before** customer/order insertion | Code trace + concurrency simulation | Fixed and Retested |
+| REM-06 | Medium | `website/api/orders/checkout.js:178` | Unknown non-`Regular` variant label fell back silently to ₹0 delta | Reject unknown variants strictly with HTTP `400` | Code trace verified | Fixed and Retested |
+| REM-07 | Medium | `website/api/orders/track.js:76` | Cancelled/refunded orders could show `accepted`/`preparing`/`ready` milestones | Added `isTerminalCancelled` guard | Code trace verified | Fixed and Retested |
+| REM-08 | Medium | `website/api/_lib/supabaseServer.js:116` | Malformed stored PIN hash strings could throw inside `scryptSync` | Added hex format validation + `try/catch` returning `false` | `runDeepAuditSuite.mjs` (`CRYPTO`) | Fixed and Retested |
+| REM-09 | Medium | `website/src/erp/erpStore.ts:238` | Credit note for pending-settlement invoice missed `1020` credit reversal; `Date.now()` IDs could collide | Added pending-settlement reversal line and sequence-scoped IDs | TypeScript + Vite build green | Fixed and Retested |
+| REM-10 | Medium | `app/src/main/AndroidManifest.xml:17` | `android:allowBackup="true"` with empty backup exclusion rules | Set `allowBackup="false"` and excluded prefs/DB/files in `backup_rules.xml` & `data_extraction_rules.xml` | `:app:testDebugUnitTest` BUILD SUCCESSFUL | Fixed and Retested |
+| REM-11 | High | `app/src/main/java/com/example/data/LocalCanteenStore.kt:1348` | `DEFAULT_DEV_PASSWORD = "admin123"` exists for local evaluation mode | Kept for offline preview usability; must be replaced by Supabase Auth accounts before release APK | Tracked blocker | Blocked |
+| REM-12 | High | `backend/migrations/003_security_isolation_conflicts.sql` | Multi-tenant RLS, immutable audit trigger, and atomic RPCs not yet applied to live DB | Migration authored & ordered in `backend/DEPLOYMENT.md` | Needs live staging Supabase | Blocked |

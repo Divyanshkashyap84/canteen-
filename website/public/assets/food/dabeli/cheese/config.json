@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "dabeli__cheese",
+  "menuItemId": "vd_02",
+  "variantLabel": "Cheese",
+  "variantDeltaInr": 20,
+  "slug": "cheese",
+  "templateId": "dabeli",
+  "categoryDisplay": "Dabeli",
+  "name": "Cheese Dabeli",
+  "basePriceInr": 35,
+  "priceInr": 55,
+  "prepMinutes": 4,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt",
+    "cheese_melt"
+  ],
+  "cookingLabel": "Butter & melted cheese crown",
+  "accentColor": "#C93C44",
+  "stageBackground": "#FFEDE6",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#E3A44E",
+      "accent": "#FFF1D4",
+      "offsetY": 82,
+      "assembledY": 34,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "masala",
+      "label": "Dabeli Masala Filling",
+      "kind": "dabeli_masala",
+      "color": "#9C3C24",
+      "accent": "#D96A3A",
+      "offsetY": 28,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "toppings",
+      "label": "Peanuts & Pomegranate",
+      "kind": "dabeli_toppings",
+      "color": "#D13B47",
+      "accent": "#C88D48",
+      "offsetY": -16,
+      "assembledY": -6,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "sev",
+      "label": "Fine Crunchy Sev",
+      "kind": "sev_ring",
+      "color": "#EAB539",
+      "accent": "#F9DC75",
+      "offsetY": -38,
+      "assembledY": -14,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "butter",
+      "label": "Golden Butter",
+      "kind": "butter_pat",
+      "color": "#F8D45C",
+      "offsetY": -58,
+      "assembledY": -22,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 4
+    },
+    {
+      "id": "cheese",
+      "label": "Grated Cheese",
+      "kind": "grated_cheese",
+      "color": "#FFD966",
+      "offsetY": -74,
+      "assembledY": -26,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 5
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#D48A2D",
+      "offsetY": -100,
+      "assembledY": -42,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 6
+    }
+  ],
+  "timelineSteps": [
+    "Open pav",
+    "Spread masala",
+    "Add peanuts & pomegranate",
+    "Sprinkle sev",
+    "Coat butter",
+    "Melt cheese",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/dabeli/cheese",
+    "configJson": "/assets/food/dabeli/cheese/config.json",
+    "thumbnail": "/assets/food/dabeli/cheese/thumbnail.webp",
+    "hero": "/assets/food/dabeli/cheese/hero.webp",
+    "assembled": "/assets/food/dabeli/cheese/assembled.webp",
+    "exploded": "/assets/food/dabeli/cheese/exploded.webp",
+    "modelGlb": "/assets/food/dabeli/cheese/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": true,
+    "cheese": true
+  }
+}

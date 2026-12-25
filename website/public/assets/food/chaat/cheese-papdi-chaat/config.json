@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chaat__cheese-papdi-chaat",
+  "menuItemId": "ch_09",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-papdi-chaat",
+  "templateId": "chaat",
+  "categoryDisplay": "Chaat",
+  "name": "Cheese Papdi Chaat",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 5,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "cheese_melt",
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Finished with fresh grated cheese",
+  "accentColor": "#E07A22",
+  "stageBackground": "#FFF4DF",
+  "hasSteam": false,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "base",
+      "label": "Crisp Flat Papdi",
+      "kind": "chaat_papdi",
+      "color": "#D49A42",
+      "accent": "#9E6B24",
+      "offsetY": 64,
+      "assembledY": 18,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Sweet & Mint Chutneys",
+      "kind": "chutney_drizzle",
+      "color": "#3D8C40",
+      "accent": "#7A3018",
+      "offsetY": 18,
+      "assembledY": 0,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "curd",
+      "label": "Chilled Sweet Curd",
+      "kind": "curd_dollop",
+      "color": "#FFFDF5",
+      "accent": "#EFE9D9",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "sev",
+      "label": "Golden Nylon Sev",
+      "kind": "sev_ring",
+      "color": "#F0B93A",
+      "accent": "#FCE07C",
+      "offsetY": -46,
+      "assembledY": -16,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Grated Cheese Crown",
+      "kind": "grated_cheese",
+      "color": "#FFD966",
+      "accent": "#FFF2B2",
+      "offsetY": -74,
+      "assembledY": -26,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Place crispy base",
+    "Pour chutneys",
+    "Spoon chilled curd",
+    "Sprinkle sev",
+    "Add grated cheese"
+  ],
+  "assets": {
+    "dir": "/assets/food/chaat/cheese-papdi-chaat",
+    "configJson": "/assets/food/chaat/cheese-papdi-chaat/config.json",
+    "thumbnail": "/assets/food/chaat/cheese-papdi-chaat/thumbnail.webp",
+    "hero": "/assets/food/chaat/cheese-papdi-chaat/hero.webp",
+    "assembled": "/assets/food/chaat/cheese-papdi-chaat/assembled.webp",
+    "exploded": "/assets/food/chaat/cheese-papdi-chaat/exploded.webp",
+    "modelGlb": "/assets/food/chaat/cheese-papdi-chaat/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "base": "papdi",
+    "curd": true,
+    "cheese": true
+  }
+}

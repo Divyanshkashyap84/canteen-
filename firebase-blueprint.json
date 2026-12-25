@@ -1,0 +1,184 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated student or canteen staff profile for Swaminarayan University.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the user." },
+        "displayName": { "type": "string", "description": "Full display name." },
+        "email": { "type": "string", "description": "Verified Google account email." },
+        "department": { "type": "string", "description": "University department." },
+        "enrollmentNo": { "type": "string", "description": "Student enrollment number." },
+        "phone": { "type": "string", "description": "Optional contact phone number." },
+        "savedDishIds": { "type": "array", "items": { "type": "string" }, "description": "Saved favourite dish IDs (max 84)." },
+        "role": { "type": "string", "enum": ["STUDENT", "STAFF", "OWNER"] },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "department", "role", "createdAt", "updatedAt"]
+    },
+    "MenuItem": {
+      "title": "MenuItem",
+      "description": "Digital canteen dish across 14 categories.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "priceInr": { "type": "integer" },
+        "prepMinutes": { "type": "integer" },
+        "imageGroup": { "type": "string", "enum": ["HERO", "SNACKS", "MEALS", "BEVERAGES"] },
+        "variantsJson": { "type": "string" },
+        "vegetarian": { "type": "boolean" },
+        "jainAvailable": { "type": "boolean" },
+        "bestseller": { "type": "boolean" },
+        "available": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "category", "description", "priceInr", "prepMinutes", "imageGroup", "vegetarian", "jainAvailable", "bestseller", "available", "createdAt", "updatedAt"]
+    },
+    "BreakSlot": {
+      "title": "BreakSlot",
+      "description": "Department-wise class break pickup slot with capacity reservation.",
+      "type": "object",
+      "properties": {
+        "department": { "type": "string" },
+        "label": { "type": "string" },
+        "windowText": { "type": "string" },
+        "capacity": { "type": "integer" },
+        "reservedCount": { "type": "integer" },
+        "slotStatus": { "type": "string", "enum": ["OPEN", "CLOSED"] },
+        "sortOrder": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["department", "label", "windowText", "capacity", "reservedCount", "slotStatus", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "CanteenOrder": {
+      "title": "CanteenOrder",
+      "description": "Student pre-order with 5-layer payment verification scorecard and collection token.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "department": { "type": "string" },
+        "slotId": { "type": "string" },
+        "slotLabel": { "type": "string" },
+        "itemsSummary": { "type": "string" },
+        "itemCount": { "type": "integer" },
+        "totalAmountInr": { "type": "integer" },
+        "paymentMethod": { "type": "string", "enum": ["PAYTM_UPI", "CASH"] },
+        "utrReference": { "type": "string" },
+        "receiptHash": { "type": "string" },
+        "receiptMetaSummary": { "type": "string" },
+        "aiExtractedAmount": { "type": "integer" },
+        "aiExtractedUtr": { "type": "string" },
+        "aiExtractedRecipient": { "type": "string" },
+        "aiExtractedTime": { "type": "string" },
+        "aiExtractedStatus": { "type": "string" },
+        "layerReceiptScore": { "type": "integer" },
+        "layerImageRisk": { "type": "string" },
+        "layerDuplicateFlag": { "type": "boolean" },
+        "layerReconciled": { "type": "boolean" },
+        "merchantConfirmed": { "type": "boolean" },
+        "merchantRefId": { "type": "string" },
+        "paymentState": { "type": "string", "enum": ["SUSPICIOUS", "UNVERIFIED", "CONFIRMED"] },
+        "verificationNotes": { "type": "string" },
+        "orderStatus": { "type": "string", "enum": ["SUBMITTED", "ACCEPTED", "PREPARING", "READY", "COLLECTED", "REJECTED"] },
+        "rejectionReason": { "type": "string" },
+        "tokenCode": { "type": "string" },
+        "pickupPin": { "type": "string" },
+        "refundState": { "type": "string", "enum": ["NONE", "REQUESTED", "AUTO_INITIATED", "MANUAL_PENDING", "COMPLETED"] },
+        "refundReason": { "type": "string" },
+        "refundReference": { "type": "string" },
+        "rating": { "type": "integer" },
+        "ratingNote": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "studentName", "department", "slotId", "slotLabel",
+        "itemsSummary", "itemCount", "totalAmountInr", "paymentMethod",
+        "utrReference", "receiptHash", "layerDuplicateFlag", "layerReconciled",
+        "merchantConfirmed", "paymentState", "orderStatus", "tokenCode",
+        "pickupPin", "refundState", "createdAt", "updatedAt"
+      ]
+    },
+    "ReceiptFingerprint": {
+      "title": "ReceiptFingerprint",
+      "description": "Immutable duplicate-protection index entry for UTR references and image SHA-256 hashes.",
+      "type": "object",
+      "properties": {
+        "fingerprintType": { "type": "string", "enum": ["UTR", "IMAGE_SHA256"] },
+        "ownerUid": { "type": "string" },
+        "orderId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fingerprintType", "ownerUid", "orderId", "createdAt"]
+    },
+    "MerchantSettings": {
+      "title": "MerchantSettings",
+      "description": "Global SU Smart Canteen configuration controlled by the owner.",
+      "type": "object",
+      "properties": {
+        "canteenName": { "type": "string" },
+        "upiVpa": { "type": "string" },
+        "canteenOpen": { "type": "boolean" },
+        "announcement": { "type": "string" },
+        "openingHours": { "type": "string" },
+        "defaultSlotCapacity": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["canteenName", "upiVpa", "canteenOpen", "announcement", "updatedAt"]
+    },
+    "VerificationAudit": {
+      "title": "VerificationAudit",
+      "description": "Immutable audit entry written during 5-layer payment verification.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string" },
+        "submittedBy": { "type": "string" },
+        "paymentState": { "type": "string", "enum": ["SUSPICIOUS", "UNVERIFIED", "CONFIRMED"] },
+        "summary": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "submittedBy", "paymentState", "summary", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student and staff campus profiles."
+    },
+    "/admins/{adminId}": {
+      "schema": { "type": "object" },
+      "description": "Trusted owner/admin registry documents."
+    },
+    "/menu_items/{itemId}": {
+      "schema": { "$ref": "#/entities/MenuItem" },
+      "description": "Campus canteen digital menu catalog (77 dishes across 14 categories)."
+    },
+    "/break_slots/{slotId}": {
+      "schema": { "$ref": "#/entities/BreakSlot" },
+      "description": "Department-wise class break pickup slots."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/CanteenOrder" },
+      "description": "Student pre-orders and kitchen fulfillment records."
+    },
+    "/receipt_fingerprints/{fingerprintId}": {
+      "schema": { "$ref": "#/entities/ReceiptFingerprint" },
+      "description": "Duplicate protection registry for UTRs and receipt SHA-256 hashes."
+    },
+    "/merchant_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/MerchantSettings" },
+      "description": "Canteen operating state and Paytm UPI configuration."
+    },
+    "/verification_audits/{auditId}": {
+      "schema": { "$ref": "#/entities/VerificationAudit" },
+      "description": "5-layer payment intelligence audit log."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Smart Canteen Admin",
+  "description": "Private Android admin app for Swaminarayan University Smart Canteen — unlimited pre-order ops, 7-layer payment intelligence, kitchen batch prep, and Website Control Centre. Independent customer website lives in /website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

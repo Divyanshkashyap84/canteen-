@@ -1,0 +1,1822 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "SU Smart Canteen",
+  "campus": "Swaminarayan University",
+  "generatedAt": "2026-12-25T18:18:03.219Z",
+  "externalZipStatus": "NOT_ATTACHED_IN_WORKSPACE",
+  "totalTemplates": 16,
+  "totalExperiences": 84,
+  "templates": [
+    {
+      "id": "vadapav",
+      "label": "Vadapav",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Pav split, vada drop, chutney, butter/cheese/mayo.",
+      "count": 4
+    },
+    {
+      "id": "dabeli",
+      "label": "Dabeli",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Kutchi masala, peanuts, pomegranate, sev, butter/cheese.",
+      "count": 3
+    },
+    {
+      "id": "samosa-pav",
+      "label": "Samosa Pav",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Pav separation, crisp samosa, chutneys, variant finish.",
+      "count": 3
+    },
+    {
+      "id": "burger",
+      "label": "Burger",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Exploded bun stack, veggies, aloo tikki, melted cheese.",
+      "count": 4
+    },
+    {
+      "id": "sandwich",
+      "label": "Sandwiches",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Single to triple-decker club with spreads & grill marks.",
+      "count": 18
+    },
+    {
+      "id": "maska-bun",
+      "label": "Maska Bun",
+      "phase": 1,
+      "phaseLabel": "Layered",
+      "summary": "Bakery bun opening with butter, jam, or chocolate.",
+      "count": 3
+    },
+    {
+      "id": "maggi",
+      "label": "Maggi",
+      "phase": 2,
+      "phaseLabel": "Mixed",
+      "summary": "Noodles, masala, veggies, melting butter & cheese.",
+      "count": 6
+    },
+    {
+      "id": "chinese",
+      "label": "Chinese",
+      "phase": 2,
+      "phaseLabel": "Mixed",
+      "summary": "Wok tossing noodles, rice, gravy, paneer & manchurian.",
+      "count": 8
+    },
+    {
+      "id": "pulav",
+      "label": "Pulav",
+      "phase": 2,
+      "phaseLabel": "Mixed",
+      "summary": "Steaming basmati rice, garden veggies & paneer.",
+      "count": 2
+    },
+    {
+      "id": "chaat",
+      "label": "Chaat",
+      "phase": 2,
+      "phaseLabel": "Mixed",
+      "summary": "Bhel, papdi, puri, basket, curd, chutneys & sev.",
+      "count": 11
+    },
+    {
+      "id": "paratha",
+      "label": "Paratha",
+      "phase": 3,
+      "phaseLabel": "Stuffed & Fried",
+      "summary": "Dough, stuffing preview, tawa sear & warm butter.",
+      "count": 5
+    },
+    {
+      "id": "puff",
+      "label": "Puff",
+      "phase": 3,
+      "phaseLabel": "Stuffed & Fried",
+      "summary": "Flaky pastry split, masala, sev, mayo & cheese.",
+      "count": 6
+    },
+    {
+      "id": "momos",
+      "label": "Momos",
+      "phase": 3,
+      "phaseLabel": "Stuffed & Fried",
+      "summary": "Crispy dumplings, garlic dip & peri-peri dust.",
+      "count": 2
+    },
+    {
+      "id": "fries",
+      "label": "Fries",
+      "phase": 3,
+      "phaseLabel": "Stuffed & Fried",
+      "summary": "Carton drop, golden batons, peri-peri & cheese pour.",
+      "count": 4
+    },
+    {
+      "id": "breakfast",
+      "label": "Breakfast",
+      "phase": 3,
+      "phaseLabel": "Stuffed & Fried",
+      "summary": "Samosa, kachori filling previews & poha garnish.",
+      "count": 3
+    },
+    {
+      "id": "beverages",
+      "label": "Beverages",
+      "phase": 4,
+      "phaseLabel": "Liquid",
+      "summary": "Hot cup placement, chai/coffee pour, crema & steam.",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "vadapav__oil",
+      "menuItemId": "vd_01",
+      "name": "Oil Vadapav",
+      "templateId": "vadapav",
+      "variantLabel": "Oil",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/vadapav/oil/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/vadapav/oil/thumbnail.webp",
+        "hero": "/assets/food/vadapav/oil/hero.webp",
+        "assembled": "/assets/food/vadapav/oil/assembled.webp",
+        "exploded": "/assets/food/vadapav/oil/exploded.webp",
+        "modelGlb": "/assets/food/vadapav/oil/model.glb"
+      }
+    },
+    {
+      "id": "vadapav__butter",
+      "menuItemId": "vd_01",
+      "name": "Butter Vadapav",
+      "templateId": "vadapav",
+      "variantLabel": "Butter",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/vadapav/butter/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/vadapav/butter/thumbnail.webp",
+        "hero": "/assets/food/vadapav/butter/hero.webp",
+        "assembled": "/assets/food/vadapav/butter/assembled.webp",
+        "exploded": "/assets/food/vadapav/butter/exploded.webp",
+        "modelGlb": "/assets/food/vadapav/butter/model.glb"
+      }
+    },
+    {
+      "id": "vadapav__cheese",
+      "menuItemId": "vd_01",
+      "name": "Cheese Vadapav",
+      "templateId": "vadapav",
+      "variantLabel": "Cheese",
+      "priceInr": 55,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/vadapav/cheese/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 6,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/vadapav/cheese/thumbnail.webp",
+        "hero": "/assets/food/vadapav/cheese/hero.webp",
+        "assembled": "/assets/food/vadapav/cheese/assembled.webp",
+        "exploded": "/assets/food/vadapav/cheese/exploded.webp",
+        "modelGlb": "/assets/food/vadapav/cheese/model.glb"
+      }
+    },
+    {
+      "id": "vadapav__mayo",
+      "menuItemId": "vd_01",
+      "name": "Mayo Vadapav",
+      "templateId": "vadapav",
+      "variantLabel": "Mayo",
+      "priceInr": 55,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/vadapav/mayo/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/vadapav/mayo/thumbnail.webp",
+        "hero": "/assets/food/vadapav/mayo/hero.webp",
+        "assembled": "/assets/food/vadapav/mayo/assembled.webp",
+        "exploded": "/assets/food/vadapav/mayo/exploded.webp",
+        "modelGlb": "/assets/food/vadapav/mayo/model.glb"
+      }
+    },
+    {
+      "id": "dabeli__oil",
+      "menuItemId": "vd_02",
+      "name": "Oil Dabeli",
+      "templateId": "dabeli",
+      "variantLabel": "Oil",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/dabeli/oil/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/dabeli/oil/thumbnail.webp",
+        "hero": "/assets/food/dabeli/oil/hero.webp",
+        "assembled": "/assets/food/dabeli/oil/assembled.webp",
+        "exploded": "/assets/food/dabeli/oil/exploded.webp",
+        "modelGlb": "/assets/food/dabeli/oil/model.glb"
+      }
+    },
+    {
+      "id": "dabeli__butter",
+      "menuItemId": "vd_02",
+      "name": "Butter Dabeli",
+      "templateId": "dabeli",
+      "variantLabel": "Butter",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/dabeli/butter/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 6,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/dabeli/butter/thumbnail.webp",
+        "hero": "/assets/food/dabeli/butter/hero.webp",
+        "assembled": "/assets/food/dabeli/butter/assembled.webp",
+        "exploded": "/assets/food/dabeli/butter/exploded.webp",
+        "modelGlb": "/assets/food/dabeli/butter/model.glb"
+      }
+    },
+    {
+      "id": "dabeli__cheese",
+      "menuItemId": "vd_02",
+      "name": "Cheese Dabeli",
+      "templateId": "dabeli",
+      "variantLabel": "Cheese",
+      "priceInr": 55,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/dabeli/cheese/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 7,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/dabeli/cheese/thumbnail.webp",
+        "hero": "/assets/food/dabeli/cheese/hero.webp",
+        "assembled": "/assets/food/dabeli/cheese/assembled.webp",
+        "exploded": "/assets/food/dabeli/cheese/exploded.webp",
+        "modelGlb": "/assets/food/dabeli/cheese/model.glb"
+      }
+    },
+    {
+      "id": "samosa-pav__oil",
+      "menuItemId": "vd_03",
+      "name": "Oil Samosa Pav",
+      "templateId": "samosa-pav",
+      "variantLabel": "Oil",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/samosa-pav/oil/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/samosa-pav/oil/thumbnail.webp",
+        "hero": "/assets/food/samosa-pav/oil/hero.webp",
+        "assembled": "/assets/food/samosa-pav/oil/assembled.webp",
+        "exploded": "/assets/food/samosa-pav/oil/exploded.webp",
+        "modelGlb": "/assets/food/samosa-pav/oil/model.glb"
+      }
+    },
+    {
+      "id": "samosa-pav__butter",
+      "menuItemId": "vd_03",
+      "name": "Butter Samosa Pav",
+      "templateId": "samosa-pav",
+      "variantLabel": "Butter",
+      "priceInr": 45,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/samosa-pav/butter/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/samosa-pav/butter/thumbnail.webp",
+        "hero": "/assets/food/samosa-pav/butter/hero.webp",
+        "assembled": "/assets/food/samosa-pav/butter/assembled.webp",
+        "exploded": "/assets/food/samosa-pav/butter/exploded.webp",
+        "modelGlb": "/assets/food/samosa-pav/butter/model.glb"
+      }
+    },
+    {
+      "id": "samosa-pav__cheese",
+      "menuItemId": "vd_03",
+      "name": "Cheese Samosa Pav",
+      "templateId": "samosa-pav",
+      "variantLabel": "Cheese",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/samosa-pav/cheese/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 6,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/samosa-pav/cheese/thumbnail.webp",
+        "hero": "/assets/food/samosa-pav/cheese/hero.webp",
+        "assembled": "/assets/food/samosa-pav/cheese/assembled.webp",
+        "exploded": "/assets/food/samosa-pav/cheese/exploded.webp",
+        "modelGlb": "/assets/food/samosa-pav/cheese/model.glb"
+      }
+    },
+    {
+      "id": "chaat__bombay-bhel",
+      "menuItemId": "ch_01",
+      "name": "Bombay Bhel",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/bombay-bhel/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/bombay-bhel/thumbnail.webp",
+        "hero": "/assets/food/chaat/bombay-bhel/hero.webp",
+        "assembled": "/assets/food/chaat/bombay-bhel/assembled.webp",
+        "exploded": "/assets/food/chaat/bombay-bhel/exploded.webp",
+        "modelGlb": "/assets/food/chaat/bombay-bhel/model.glb"
+      }
+    },
+    {
+      "id": "chaat__papdi-chaat",
+      "menuItemId": "ch_02",
+      "name": "Papdi Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/papdi-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/papdi-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/papdi-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/papdi-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/papdi-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/papdi-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chaat__dahi-puri",
+      "menuItemId": "ch_03",
+      "name": "Dahi Puri",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/dahi-puri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/dahi-puri/thumbnail.webp",
+        "hero": "/assets/food/chaat/dahi-puri/hero.webp",
+        "assembled": "/assets/food/chaat/dahi-puri/assembled.webp",
+        "exploded": "/assets/food/chaat/dahi-puri/exploded.webp",
+        "modelGlb": "/assets/food/chaat/dahi-puri/model.glb"
+      }
+    },
+    {
+      "id": "chaat__sev-puri",
+      "menuItemId": "ch_04",
+      "name": "Sev Puri",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/sev-puri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/sev-puri/thumbnail.webp",
+        "hero": "/assets/food/chaat/sev-puri/hero.webp",
+        "assembled": "/assets/food/chaat/sev-puri/assembled.webp",
+        "exploded": "/assets/food/chaat/sev-puri/exploded.webp",
+        "modelGlb": "/assets/food/chaat/sev-puri/model.glb"
+      }
+    },
+    {
+      "id": "chaat__chutney-puri",
+      "menuItemId": "ch_05",
+      "name": "Chutney Puri",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/chutney-puri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/chutney-puri/thumbnail.webp",
+        "hero": "/assets/food/chaat/chutney-puri/hero.webp",
+        "assembled": "/assets/food/chaat/chutney-puri/assembled.webp",
+        "exploded": "/assets/food/chaat/chutney-puri/exploded.webp",
+        "modelGlb": "/assets/food/chaat/chutney-puri/model.glb"
+      }
+    },
+    {
+      "id": "chaat__basket-chaat",
+      "menuItemId": "ch_06",
+      "name": "Basket Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/basket-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/basket-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/basket-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/basket-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/basket-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/basket-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chaat__cheese-basket-chaat",
+      "menuItemId": "ch_07",
+      "name": "Cheese Basket Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/cheese-basket-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/cheese-basket-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/cheese-basket-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/cheese-basket-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/cheese-basket-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/cheese-basket-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chaat__cheese-bombay-bhel",
+      "menuItemId": "ch_08",
+      "name": "Cheese Bombay Bhel",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/cheese-bombay-bhel/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/cheese-bombay-bhel/thumbnail.webp",
+        "hero": "/assets/food/chaat/cheese-bombay-bhel/hero.webp",
+        "assembled": "/assets/food/chaat/cheese-bombay-bhel/assembled.webp",
+        "exploded": "/assets/food/chaat/cheese-bombay-bhel/exploded.webp",
+        "modelGlb": "/assets/food/chaat/cheese-bombay-bhel/model.glb"
+      }
+    },
+    {
+      "id": "chaat__cheese-papdi-chaat",
+      "menuItemId": "ch_09",
+      "name": "Cheese Papdi Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/cheese-papdi-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/cheese-papdi-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/cheese-papdi-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/cheese-papdi-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/cheese-papdi-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/cheese-papdi-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chaat__samosa-chaat",
+      "menuItemId": "ch_10",
+      "name": "Samosa Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/samosa-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/samosa-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/samosa-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/samosa-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/samosa-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/samosa-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chaat__kachori-chaat",
+      "menuItemId": "ch_11",
+      "name": "Kachori Chaat",
+      "templateId": "chaat",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chaat/kachori-chaat/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chaat/kachori-chaat/thumbnail.webp",
+        "hero": "/assets/food/chaat/kachori-chaat/hero.webp",
+        "assembled": "/assets/food/chaat/kachori-chaat/assembled.webp",
+        "exploded": "/assets/food/chaat/kachori-chaat/exploded.webp",
+        "modelGlb": "/assets/food/chaat/kachori-chaat/model.glb"
+      }
+    },
+    {
+      "id": "chinese__manchurian-dry",
+      "menuItemId": "cn_01",
+      "name": "Manchurian Dry",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 100,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/manchurian-dry/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/manchurian-dry/thumbnail.webp",
+        "hero": "/assets/food/chinese/manchurian-dry/hero.webp",
+        "assembled": "/assets/food/chinese/manchurian-dry/assembled.webp",
+        "exploded": "/assets/food/chinese/manchurian-dry/exploded.webp",
+        "modelGlb": "/assets/food/chinese/manchurian-dry/model.glb"
+      }
+    },
+    {
+      "id": "chinese__manchurian-gravy",
+      "menuItemId": "cn_02",
+      "name": "Manchurian Gravy",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 110,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/manchurian-gravy/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/manchurian-gravy/thumbnail.webp",
+        "hero": "/assets/food/chinese/manchurian-gravy/hero.webp",
+        "assembled": "/assets/food/chinese/manchurian-gravy/assembled.webp",
+        "exploded": "/assets/food/chinese/manchurian-gravy/exploded.webp",
+        "modelGlb": "/assets/food/chinese/manchurian-gravy/model.glb"
+      }
+    },
+    {
+      "id": "chinese__fried-rice",
+      "menuItemId": "cn_03",
+      "name": "Fried Rice",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/fried-rice/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/fried-rice/thumbnail.webp",
+        "hero": "/assets/food/chinese/fried-rice/hero.webp",
+        "assembled": "/assets/food/chinese/fried-rice/assembled.webp",
+        "exploded": "/assets/food/chinese/fried-rice/exploded.webp",
+        "modelGlb": "/assets/food/chinese/fried-rice/model.glb"
+      }
+    },
+    {
+      "id": "chinese__veg-hakka-noodles",
+      "menuItemId": "cn_04",
+      "name": "Veg Hakka Noodles",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/veg-hakka-noodles/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/veg-hakka-noodles/thumbnail.webp",
+        "hero": "/assets/food/chinese/veg-hakka-noodles/hero.webp",
+        "assembled": "/assets/food/chinese/veg-hakka-noodles/assembled.webp",
+        "exploded": "/assets/food/chinese/veg-hakka-noodles/exploded.webp",
+        "modelGlb": "/assets/food/chinese/veg-hakka-noodles/model.glb"
+      }
+    },
+    {
+      "id": "chinese__pasta",
+      "menuItemId": "cn_05",
+      "name": "Pasta",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/pasta/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/pasta/thumbnail.webp",
+        "hero": "/assets/food/chinese/pasta/hero.webp",
+        "assembled": "/assets/food/chinese/pasta/assembled.webp",
+        "exploded": "/assets/food/chinese/pasta/exploded.webp",
+        "modelGlb": "/assets/food/chinese/pasta/model.glb"
+      }
+    },
+    {
+      "id": "chinese__manchurian-fried-rice",
+      "menuItemId": "cn_06",
+      "name": "Manchurian Fried Rice",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/manchurian-fried-rice/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/manchurian-fried-rice/thumbnail.webp",
+        "hero": "/assets/food/chinese/manchurian-fried-rice/hero.webp",
+        "assembled": "/assets/food/chinese/manchurian-fried-rice/assembled.webp",
+        "exploded": "/assets/food/chinese/manchurian-fried-rice/exploded.webp",
+        "modelGlb": "/assets/food/chinese/manchurian-fried-rice/model.glb"
+      }
+    },
+    {
+      "id": "chinese__manchurian-noodles",
+      "menuItemId": "cn_07",
+      "name": "Manchurian Noodles",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/manchurian-noodles/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/manchurian-noodles/thumbnail.webp",
+        "hero": "/assets/food/chinese/manchurian-noodles/hero.webp",
+        "assembled": "/assets/food/chinese/manchurian-noodles/assembled.webp",
+        "exploded": "/assets/food/chinese/manchurian-noodles/exploded.webp",
+        "modelGlb": "/assets/food/chinese/manchurian-noodles/model.glb"
+      }
+    },
+    {
+      "id": "chinese__paneer-chilli-dry",
+      "menuItemId": "cn_08",
+      "name": "Paneer Chilli Dry",
+      "templateId": "chinese",
+      "variantLabel": "Regular",
+      "priceInr": 150,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/chinese/paneer-chilli-dry/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/chinese/paneer-chilli-dry/thumbnail.webp",
+        "hero": "/assets/food/chinese/paneer-chilli-dry/hero.webp",
+        "assembled": "/assets/food/chinese/paneer-chilli-dry/assembled.webp",
+        "exploded": "/assets/food/chinese/paneer-chilli-dry/exploded.webp",
+        "modelGlb": "/assets/food/chinese/paneer-chilli-dry/model.glb"
+      }
+    },
+    {
+      "id": "burger__aloo-tikki",
+      "menuItemId": "bg_01",
+      "name": "Aloo Tikki Burger",
+      "templateId": "burger",
+      "variantLabel": "Regular",
+      "priceInr": 80,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/burger/aloo-tikki/config.json",
+      "fallbackPhoto": "/assets/food/burger.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/burger/aloo-tikki/thumbnail.webp",
+        "hero": "/assets/food/burger/aloo-tikki/hero.webp",
+        "assembled": "/assets/food/burger/aloo-tikki/assembled.webp",
+        "exploded": "/assets/food/burger/aloo-tikki/exploded.webp",
+        "modelGlb": "/assets/food/burger/aloo-tikki/model.glb"
+      }
+    },
+    {
+      "id": "burger__veg-aloo-tikki",
+      "menuItemId": "bg_02",
+      "name": "Veg Aloo Tikki Burger",
+      "templateId": "burger",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/burger/veg-aloo-tikki/config.json",
+      "fallbackPhoto": "/assets/food/burger.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/burger/veg-aloo-tikki/thumbnail.webp",
+        "hero": "/assets/food/burger/veg-aloo-tikki/hero.webp",
+        "assembled": "/assets/food/burger/veg-aloo-tikki/assembled.webp",
+        "exploded": "/assets/food/burger/veg-aloo-tikki/exploded.webp",
+        "modelGlb": "/assets/food/burger/veg-aloo-tikki/model.glb"
+      }
+    },
+    {
+      "id": "burger__cheese-aloo-tikki",
+      "menuItemId": "bg_03",
+      "name": "Cheese Aloo Tikki Burger",
+      "templateId": "burger",
+      "variantLabel": "Regular",
+      "priceInr": 110,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/burger/cheese-aloo-tikki/config.json",
+      "fallbackPhoto": "/assets/food/burger.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/burger/cheese-aloo-tikki/thumbnail.webp",
+        "hero": "/assets/food/burger/cheese-aloo-tikki/hero.webp",
+        "assembled": "/assets/food/burger/cheese-aloo-tikki/assembled.webp",
+        "exploded": "/assets/food/burger/cheese-aloo-tikki/exploded.webp",
+        "modelGlb": "/assets/food/burger/cheese-aloo-tikki/model.glb"
+      }
+    },
+    {
+      "id": "burger__cheese-veg-aloo-tikki",
+      "menuItemId": "bg_04",
+      "name": "Cheese Veg Aloo Tikki Burger",
+      "templateId": "burger",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/burger/cheese-veg-aloo-tikki/config.json",
+      "fallbackPhoto": "/assets/food/burger.jpg",
+      "layerCount": 6,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/burger/cheese-veg-aloo-tikki/thumbnail.webp",
+        "hero": "/assets/food/burger/cheese-veg-aloo-tikki/hero.webp",
+        "assembled": "/assets/food/burger/cheese-veg-aloo-tikki/assembled.webp",
+        "exploded": "/assets/food/burger/cheese-veg-aloo-tikki/exploded.webp",
+        "modelGlb": "/assets/food/burger/cheese-veg-aloo-tikki/model.glb"
+      }
+    },
+    {
+      "id": "breakfast__samosa",
+      "menuItemId": "bs_01",
+      "name": "Samosa",
+      "templateId": "breakfast",
+      "variantLabel": "Regular",
+      "priceInr": 30,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/breakfast/samosa/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/breakfast/samosa/thumbnail.webp",
+        "hero": "/assets/food/breakfast/samosa/hero.webp",
+        "assembled": "/assets/food/breakfast/samosa/assembled.webp",
+        "exploded": "/assets/food/breakfast/samosa/exploded.webp",
+        "modelGlb": "/assets/food/breakfast/samosa/model.glb"
+      }
+    },
+    {
+      "id": "breakfast__kachori",
+      "menuItemId": "bs_02",
+      "name": "Kachori",
+      "templateId": "breakfast",
+      "variantLabel": "Regular",
+      "priceInr": 30,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/breakfast/kachori/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/breakfast/kachori/thumbnail.webp",
+        "hero": "/assets/food/breakfast/kachori/hero.webp",
+        "assembled": "/assets/food/breakfast/kachori/assembled.webp",
+        "exploded": "/assets/food/breakfast/kachori/exploded.webp",
+        "modelGlb": "/assets/food/breakfast/kachori/model.glb"
+      }
+    },
+    {
+      "id": "breakfast__poha",
+      "menuItemId": "bs_03",
+      "name": "Poha",
+      "templateId": "breakfast",
+      "variantLabel": "Regular",
+      "priceInr": 30,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/breakfast/poha/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/breakfast/poha/thumbnail.webp",
+        "hero": "/assets/food/breakfast/poha/hero.webp",
+        "assembled": "/assets/food/breakfast/poha/assembled.webp",
+        "exploded": "/assets/food/breakfast/poha/exploded.webp",
+        "modelGlb": "/assets/food/breakfast/poha/model.glb"
+      }
+    },
+    {
+      "id": "pulav__veg-pulav",
+      "menuItemId": "pl_01",
+      "name": "Veg Pulav",
+      "templateId": "pulav",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/pulav/veg-pulav/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/pulav/veg-pulav/thumbnail.webp",
+        "hero": "/assets/food/pulav/veg-pulav/hero.webp",
+        "assembled": "/assets/food/pulav/veg-pulav/assembled.webp",
+        "exploded": "/assets/food/pulav/veg-pulav/exploded.webp",
+        "modelGlb": "/assets/food/pulav/veg-pulav/model.glb"
+      }
+    },
+    {
+      "id": "pulav__veg-paneer-pulav",
+      "menuItemId": "pl_02",
+      "name": "Veg Paneer Pulav",
+      "templateId": "pulav",
+      "variantLabel": "Regular",
+      "priceInr": 120,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/pulav/veg-paneer-pulav/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/pulav/veg-paneer-pulav/thumbnail.webp",
+        "hero": "/assets/food/pulav/veg-paneer-pulav/hero.webp",
+        "assembled": "/assets/food/pulav/veg-paneer-pulav/assembled.webp",
+        "exploded": "/assets/food/pulav/veg-paneer-pulav/exploded.webp",
+        "modelGlb": "/assets/food/pulav/veg-paneer-pulav/model.glb"
+      }
+    },
+    {
+      "id": "paratha__aloo",
+      "menuItemId": "pr_01",
+      "name": "Aloo Paratha",
+      "templateId": "paratha",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/paratha/aloo/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/paratha/aloo/thumbnail.webp",
+        "hero": "/assets/food/paratha/aloo/hero.webp",
+        "assembled": "/assets/food/paratha/aloo/assembled.webp",
+        "exploded": "/assets/food/paratha/aloo/exploded.webp",
+        "modelGlb": "/assets/food/paratha/aloo/model.glb"
+      }
+    },
+    {
+      "id": "paratha__cheese",
+      "menuItemId": "pr_02",
+      "name": "Cheese Paratha",
+      "templateId": "paratha",
+      "variantLabel": "Regular",
+      "priceInr": 110,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/paratha/cheese/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/paratha/cheese/thumbnail.webp",
+        "hero": "/assets/food/paratha/cheese/hero.webp",
+        "assembled": "/assets/food/paratha/cheese/assembled.webp",
+        "exploded": "/assets/food/paratha/cheese/exploded.webp",
+        "modelGlb": "/assets/food/paratha/cheese/model.glb"
+      }
+    },
+    {
+      "id": "paratha__paneer",
+      "menuItemId": "pr_03",
+      "name": "Paneer Paratha",
+      "templateId": "paratha",
+      "variantLabel": "Regular",
+      "priceInr": 110,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/paratha/paneer/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/paratha/paneer/thumbnail.webp",
+        "hero": "/assets/food/paratha/paneer/hero.webp",
+        "assembled": "/assets/food/paratha/paneer/assembled.webp",
+        "exploded": "/assets/food/paratha/paneer/exploded.webp",
+        "modelGlb": "/assets/food/paratha/paneer/model.glb"
+      }
+    },
+    {
+      "id": "paratha__cheese-aloo",
+      "menuItemId": "pr_04",
+      "name": "Cheese Aloo Paratha",
+      "templateId": "paratha",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/paratha/cheese-aloo/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/paratha/cheese-aloo/thumbnail.webp",
+        "hero": "/assets/food/paratha/cheese-aloo/hero.webp",
+        "assembled": "/assets/food/paratha/cheese-aloo/assembled.webp",
+        "exploded": "/assets/food/paratha/cheese-aloo/exploded.webp",
+        "modelGlb": "/assets/food/paratha/cheese-aloo/model.glb"
+      }
+    },
+    {
+      "id": "paratha__cheese-paneer",
+      "menuItemId": "pr_05",
+      "name": "Cheese Paneer Paratha",
+      "templateId": "paratha",
+      "variantLabel": "Regular",
+      "priceInr": 150,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/paratha/cheese-paneer/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/paratha/cheese-paneer/thumbnail.webp",
+        "hero": "/assets/food/paratha/cheese-paneer/hero.webp",
+        "assembled": "/assets/food/paratha/cheese-paneer/assembled.webp",
+        "exploded": "/assets/food/paratha/cheese-paneer/exploded.webp",
+        "modelGlb": "/assets/food/paratha/cheese-paneer/model.glb"
+      }
+    },
+    {
+      "id": "beverages__tea",
+      "menuItemId": "bv_01",
+      "name": "Tea",
+      "templateId": "beverages",
+      "variantLabel": "Regular",
+      "priceInr": 10,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/beverages/tea/config.json",
+      "fallbackPhoto": "/assets/food/beverages.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/beverages/tea/thumbnail.webp",
+        "hero": "/assets/food/beverages/tea/hero.webp",
+        "assembled": "/assets/food/beverages/tea/assembled.webp",
+        "exploded": "/assets/food/beverages/tea/exploded.webp",
+        "modelGlb": "/assets/food/beverages/tea/model.glb"
+      }
+    },
+    {
+      "id": "beverages__coffee",
+      "menuItemId": "bv_02",
+      "name": "Coffee",
+      "templateId": "beverages",
+      "variantLabel": "Regular",
+      "priceInr": 20,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/beverages/coffee/config.json",
+      "fallbackPhoto": "/assets/food/beverages.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/beverages/coffee/thumbnail.webp",
+        "hero": "/assets/food/beverages/coffee/hero.webp",
+        "assembled": "/assets/food/beverages/coffee/assembled.webp",
+        "exploded": "/assets/food/beverages/coffee/exploded.webp",
+        "modelGlb": "/assets/food/beverages/coffee/model.glb"
+      }
+    },
+    {
+      "id": "maska-bun__butter",
+      "menuItemId": "mb_01",
+      "name": "Butter Maska Bun",
+      "templateId": "maska-bun",
+      "variantLabel": "Regular",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maska-bun/butter/config.json",
+      "fallbackPhoto": "/assets/food/beverages.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maska-bun/butter/thumbnail.webp",
+        "hero": "/assets/food/maska-bun/butter/hero.webp",
+        "assembled": "/assets/food/maska-bun/butter/assembled.webp",
+        "exploded": "/assets/food/maska-bun/butter/exploded.webp",
+        "modelGlb": "/assets/food/maska-bun/butter/model.glb"
+      }
+    },
+    {
+      "id": "maska-bun__jam",
+      "menuItemId": "mb_02",
+      "name": "Jam Maska Bun",
+      "templateId": "maska-bun",
+      "variantLabel": "Regular",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maska-bun/jam/config.json",
+      "fallbackPhoto": "/assets/food/beverages.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maska-bun/jam/thumbnail.webp",
+        "hero": "/assets/food/maska-bun/jam/hero.webp",
+        "assembled": "/assets/food/maska-bun/jam/assembled.webp",
+        "exploded": "/assets/food/maska-bun/jam/exploded.webp",
+        "modelGlb": "/assets/food/maska-bun/jam/model.glb"
+      }
+    },
+    {
+      "id": "maska-bun__chocolate",
+      "menuItemId": "mb_03",
+      "name": "Chocolate Maska Bun",
+      "templateId": "maska-bun",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maska-bun/chocolate/config.json",
+      "fallbackPhoto": "/assets/food/beverages.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maska-bun/chocolate/thumbnail.webp",
+        "hero": "/assets/food/maska-bun/chocolate/hero.webp",
+        "assembled": "/assets/food/maska-bun/chocolate/assembled.webp",
+        "exploded": "/assets/food/maska-bun/chocolate/exploded.webp",
+        "modelGlb": "/assets/food/maska-bun/chocolate/model.glb"
+      }
+    },
+    {
+      "id": "maggi__plain",
+      "menuItemId": "mg_01",
+      "name": "Plain Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/plain/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/plain/thumbnail.webp",
+        "hero": "/assets/food/maggi/plain/hero.webp",
+        "assembled": "/assets/food/maggi/plain/assembled.webp",
+        "exploded": "/assets/food/maggi/plain/exploded.webp",
+        "modelGlb": "/assets/food/maggi/plain/model.glb"
+      }
+    },
+    {
+      "id": "maggi__butter",
+      "menuItemId": "mg_02",
+      "name": "Butter Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/butter/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/butter/thumbnail.webp",
+        "hero": "/assets/food/maggi/butter/hero.webp",
+        "assembled": "/assets/food/maggi/butter/assembled.webp",
+        "exploded": "/assets/food/maggi/butter/exploded.webp",
+        "modelGlb": "/assets/food/maggi/butter/model.glb"
+      }
+    },
+    {
+      "id": "maggi__veg",
+      "menuItemId": "mg_03",
+      "name": "Veg Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/veg/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/veg/thumbnail.webp",
+        "hero": "/assets/food/maggi/veg/hero.webp",
+        "assembled": "/assets/food/maggi/veg/assembled.webp",
+        "exploded": "/assets/food/maggi/veg/exploded.webp",
+        "modelGlb": "/assets/food/maggi/veg/model.glb"
+      }
+    },
+    {
+      "id": "maggi__double-masala",
+      "menuItemId": "mg_04",
+      "name": "Double Masala Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/double-masala/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/double-masala/thumbnail.webp",
+        "hero": "/assets/food/maggi/double-masala/hero.webp",
+        "assembled": "/assets/food/maggi/double-masala/assembled.webp",
+        "exploded": "/assets/food/maggi/double-masala/exploded.webp",
+        "modelGlb": "/assets/food/maggi/double-masala/model.glb"
+      }
+    },
+    {
+      "id": "maggi__cheese",
+      "menuItemId": "mg_05",
+      "name": "Cheese Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 70,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/cheese/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/cheese/thumbnail.webp",
+        "hero": "/assets/food/maggi/cheese/hero.webp",
+        "assembled": "/assets/food/maggi/cheese/assembled.webp",
+        "exploded": "/assets/food/maggi/cheese/exploded.webp",
+        "modelGlb": "/assets/food/maggi/cheese/model.glb"
+      }
+    },
+    {
+      "id": "maggi__veg-cheese",
+      "menuItemId": "mg_06",
+      "name": "Veg Cheese Maggi",
+      "templateId": "maggi",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/maggi/veg-cheese/config.json",
+      "fallbackPhoto": "/assets/food/meals.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/maggi/veg-cheese/thumbnail.webp",
+        "hero": "/assets/food/maggi/veg-cheese/hero.webp",
+        "assembled": "/assets/food/maggi/veg-cheese/assembled.webp",
+        "exploded": "/assets/food/maggi/veg-cheese/exploded.webp",
+        "modelGlb": "/assets/food/maggi/veg-cheese/model.glb"
+      }
+    },
+    {
+      "id": "puff__regular",
+      "menuItemId": "pf_01",
+      "name": "Regular Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 25,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/regular/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/regular/thumbnail.webp",
+        "hero": "/assets/food/puff/regular/hero.webp",
+        "assembled": "/assets/food/puff/regular/assembled.webp",
+        "exploded": "/assets/food/puff/regular/exploded.webp",
+        "modelGlb": "/assets/food/puff/regular/model.glb"
+      }
+    },
+    {
+      "id": "puff__butter",
+      "menuItemId": "pf_02",
+      "name": "Butter Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 30,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/butter/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/butter/thumbnail.webp",
+        "hero": "/assets/food/puff/butter/hero.webp",
+        "assembled": "/assets/food/puff/butter/assembled.webp",
+        "exploded": "/assets/food/puff/butter/exploded.webp",
+        "modelGlb": "/assets/food/puff/butter/model.glb"
+      }
+    },
+    {
+      "id": "puff__masala-sev",
+      "menuItemId": "pf_03",
+      "name": "Masala Sev Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/masala-sev/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/masala-sev/thumbnail.webp",
+        "hero": "/assets/food/puff/masala-sev/hero.webp",
+        "assembled": "/assets/food/puff/masala-sev/assembled.webp",
+        "exploded": "/assets/food/puff/masala-sev/exploded.webp",
+        "modelGlb": "/assets/food/puff/masala-sev/model.glb"
+      }
+    },
+    {
+      "id": "puff__cheese",
+      "menuItemId": "pf_04",
+      "name": "Cheese Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/cheese/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/cheese/thumbnail.webp",
+        "hero": "/assets/food/puff/cheese/hero.webp",
+        "assembled": "/assets/food/puff/cheese/assembled.webp",
+        "exploded": "/assets/food/puff/cheese/exploded.webp",
+        "modelGlb": "/assets/food/puff/cheese/model.glb"
+      }
+    },
+    {
+      "id": "puff__mayo",
+      "menuItemId": "pf_05",
+      "name": "Mayo Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 55,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/mayo/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/mayo/thumbnail.webp",
+        "hero": "/assets/food/puff/mayo/hero.webp",
+        "assembled": "/assets/food/puff/mayo/assembled.webp",
+        "exploded": "/assets/food/puff/mayo/exploded.webp",
+        "modelGlb": "/assets/food/puff/mayo/model.glb"
+      }
+    },
+    {
+      "id": "puff__cheese-mayo",
+      "menuItemId": "pf_06",
+      "name": "Cheese Mayo Puff",
+      "templateId": "puff",
+      "variantLabel": "Regular",
+      "priceInr": 70,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/puff/cheese-mayo/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/puff/cheese-mayo/thumbnail.webp",
+        "hero": "/assets/food/puff/cheese-mayo/hero.webp",
+        "assembled": "/assets/food/puff/cheese-mayo/assembled.webp",
+        "exploded": "/assets/food/puff/cheese-mayo/exploded.webp",
+        "modelGlb": "/assets/food/puff/cheese-mayo/model.glb"
+      }
+    },
+    {
+      "id": "fries__french",
+      "menuItemId": "ff_01",
+      "name": "French Fries",
+      "templateId": "fries",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/fries/french/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 2,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/fries/french/thumbnail.webp",
+        "hero": "/assets/food/fries/french/hero.webp",
+        "assembled": "/assets/food/fries/french/assembled.webp",
+        "exploded": "/assets/food/fries/french/exploded.webp",
+        "modelGlb": "/assets/food/fries/french/model.glb"
+      }
+    },
+    {
+      "id": "fries__peri-peri",
+      "menuItemId": "ff_02",
+      "name": "Peri Peri French Fries",
+      "templateId": "fries",
+      "variantLabel": "Regular",
+      "priceInr": 100,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/fries/peri-peri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/fries/peri-peri/thumbnail.webp",
+        "hero": "/assets/food/fries/peri-peri/hero.webp",
+        "assembled": "/assets/food/fries/peri-peri/assembled.webp",
+        "exploded": "/assets/food/fries/peri-peri/exploded.webp",
+        "modelGlb": "/assets/food/fries/peri-peri/model.glb"
+      }
+    },
+    {
+      "id": "fries__cheese",
+      "menuItemId": "ff_03",
+      "name": "Cheese French Fries",
+      "templateId": "fries",
+      "variantLabel": "Regular",
+      "priceInr": 120,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/fries/cheese/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/fries/cheese/thumbnail.webp",
+        "hero": "/assets/food/fries/cheese/hero.webp",
+        "assembled": "/assets/food/fries/cheese/assembled.webp",
+        "exploded": "/assets/food/fries/cheese/exploded.webp",
+        "modelGlb": "/assets/food/fries/cheese/model.glb"
+      }
+    },
+    {
+      "id": "fries__cheese-peri-peri",
+      "menuItemId": "ff_04",
+      "name": "Cheese Peri Peri Fries",
+      "templateId": "fries",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/fries/cheese-peri-peri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/fries/cheese-peri-peri/thumbnail.webp",
+        "hero": "/assets/food/fries/cheese-peri-peri/hero.webp",
+        "assembled": "/assets/food/fries/cheese-peri-peri/assembled.webp",
+        "exploded": "/assets/food/fries/cheese-peri-peri/exploded.webp",
+        "modelGlb": "/assets/food/fries/cheese-peri-peri/model.glb"
+      }
+    },
+    {
+      "id": "momos__fried",
+      "menuItemId": "mm_01",
+      "name": "Fried Momos",
+      "templateId": "momos",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/momos/fried/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 2,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/momos/fried/thumbnail.webp",
+        "hero": "/assets/food/momos/fried/hero.webp",
+        "assembled": "/assets/food/momos/fried/assembled.webp",
+        "exploded": "/assets/food/momos/fried/exploded.webp",
+        "modelGlb": "/assets/food/momos/fried/model.glb"
+      }
+    },
+    {
+      "id": "momos__fried-peri-peri",
+      "menuItemId": "mm_02",
+      "name": "Fried Peri Peri Momos",
+      "templateId": "momos",
+      "variantLabel": "Regular",
+      "priceInr": 100,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/momos/fried-peri-peri/config.json",
+      "fallbackPhoto": "/assets/food/snacks.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/momos/fried-peri-peri/thumbnail.webp",
+        "hero": "/assets/food/momos/fried-peri-peri/hero.webp",
+        "assembled": "/assets/food/momos/fried-peri-peri/assembled.webp",
+        "exploded": "/assets/food/momos/fried-peri-peri/exploded.webp",
+        "modelGlb": "/assets/food/momos/fried-peri-peri/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__bread-butter",
+      "menuItemId": "sw_01",
+      "name": "Bread Butter",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/bread-butter/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/bread-butter/thumbnail.webp",
+        "hero": "/assets/food/sandwich/bread-butter/hero.webp",
+        "assembled": "/assets/food/sandwich/bread-butter/assembled.webp",
+        "exploded": "/assets/food/sandwich/bread-butter/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/bread-butter/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__jam-sandwich",
+      "menuItemId": "sw_02",
+      "name": "Jam Sandwich",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 35,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/jam-sandwich/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/jam-sandwich/thumbnail.webp",
+        "hero": "/assets/food/sandwich/jam-sandwich/hero.webp",
+        "assembled": "/assets/food/sandwich/jam-sandwich/assembled.webp",
+        "exploded": "/assets/food/sandwich/jam-sandwich/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/jam-sandwich/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__chutney",
+      "menuItemId": "sw_03",
+      "name": "Chutney Sandwich",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/chutney/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/chutney/thumbnail.webp",
+        "hero": "/assets/food/sandwich/chutney/hero.webp",
+        "assembled": "/assets/food/sandwich/chutney/assembled.webp",
+        "exploded": "/assets/food/sandwich/chutney/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/chutney/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__sing-sev",
+      "menuItemId": "sw_04",
+      "name": "Sing Sev Sandwich",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/sing-sev/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/sing-sev/thumbnail.webp",
+        "hero": "/assets/food/sandwich/sing-sev/hero.webp",
+        "assembled": "/assets/food/sandwich/sing-sev/assembled.webp",
+        "exploded": "/assets/food/sandwich/sing-sev/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/sing-sev/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__butter-toast",
+      "menuItemId": "sw_05",
+      "name": "Butter Toast",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/butter-toast/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/butter-toast/thumbnail.webp",
+        "hero": "/assets/food/sandwich/butter-toast/hero.webp",
+        "assembled": "/assets/food/sandwich/butter-toast/assembled.webp",
+        "exploded": "/assets/food/sandwich/butter-toast/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/butter-toast/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__jam-toast",
+      "menuItemId": "sw_06",
+      "name": "Jam Toast",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 40,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/jam-toast/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/jam-toast/thumbnail.webp",
+        "hero": "/assets/food/sandwich/jam-toast/hero.webp",
+        "assembled": "/assets/food/sandwich/jam-toast/assembled.webp",
+        "exploded": "/assets/food/sandwich/jam-toast/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/jam-toast/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__chocolate",
+      "menuItemId": "sw_07",
+      "name": "Chocolate Sandwich",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 50,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/chocolate/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 3,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/chocolate/thumbnail.webp",
+        "hero": "/assets/food/sandwich/chocolate/hero.webp",
+        "assembled": "/assets/food/sandwich/chocolate/assembled.webp",
+        "exploded": "/assets/food/sandwich/chocolate/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/chocolate/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__aloo-matar-grill",
+      "menuItemId": "sw_08",
+      "name": "Aloo Matar Grill",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/aloo-matar-grill/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/aloo-matar-grill/thumbnail.webp",
+        "hero": "/assets/food/sandwich/aloo-matar-grill/hero.webp",
+        "assembled": "/assets/food/sandwich/aloo-matar-grill/assembled.webp",
+        "exploded": "/assets/food/sandwich/aloo-matar-grill/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/aloo-matar-grill/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__veg",
+      "menuItemId": "sw_09",
+      "name": "Veg Sandwich",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 60,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/veg/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/veg/thumbnail.webp",
+        "hero": "/assets/food/sandwich/veg/hero.webp",
+        "assembled": "/assets/food/sandwich/veg/assembled.webp",
+        "exploded": "/assets/food/sandwich/veg/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/veg/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__aloo-matar-veg",
+      "menuItemId": "sw_10",
+      "name": "Aloo Matar Veg",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 70,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/aloo-matar-veg/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/aloo-matar-veg/thumbnail.webp",
+        "hero": "/assets/food/sandwich/aloo-matar-veg/hero.webp",
+        "assembled": "/assets/food/sandwich/aloo-matar-veg/assembled.webp",
+        "exploded": "/assets/food/sandwich/aloo-matar-veg/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/aloo-matar-veg/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-grill",
+      "menuItemId": "sw_11",
+      "name": "Cheese Grill",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 80,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-grill/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 4,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-grill/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-grill/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-grill/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-grill/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-grill/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__club-grill",
+      "menuItemId": "sw_12",
+      "name": "Club Grill",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 100,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/club-grill/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 6,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/club-grill/thumbnail.webp",
+        "hero": "/assets/food/sandwich/club-grill/hero.webp",
+        "assembled": "/assets/food/sandwich/club-grill/assembled.webp",
+        "exploded": "/assets/food/sandwich/club-grill/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/club-grill/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-aloo-matar",
+      "menuItemId": "sw_13",
+      "name": "Cheese Aloo Matar",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 90,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-aloo-matar/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-aloo-matar/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-aloo-matar/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-aloo-matar/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-aloo-matar/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-aloo-matar/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-veg",
+      "menuItemId": "sw_14",
+      "name": "Cheese Veg",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 100,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-veg/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-veg/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-veg/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-veg/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-veg/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-veg/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-chilli-toast",
+      "menuItemId": "sw_15",
+      "name": "Cheese Chilli Toast",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 110,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-chilli-toast/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 5,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-chilli-toast/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-chilli-toast/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-chilli-toast/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-chilli-toast/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-chilli-toast/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__3-in-1-grill",
+      "menuItemId": "sw_16",
+      "name": "3-in-1 Grill",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/3-in-1-grill/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 7,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/3-in-1-grill/thumbnail.webp",
+        "hero": "/assets/food/sandwich/3-in-1-grill/hero.webp",
+        "assembled": "/assets/food/sandwich/3-in-1-grill/assembled.webp",
+        "exploded": "/assets/food/sandwich/3-in-1-grill/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/3-in-1-grill/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-club-grill",
+      "menuItemId": "sw_17",
+      "name": "Cheese Club Grill",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 130,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-club-grill/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 7,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-club-grill/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-club-grill/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-club-grill/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-club-grill/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-club-grill/model.glb"
+      }
+    },
+    {
+      "id": "sandwich__cheese-3-in-1",
+      "menuItemId": "sw_18",
+      "name": "Cheese 3-in-1",
+      "templateId": "sandwich",
+      "variantLabel": "Regular",
+      "priceInr": 160,
+      "recipeStatus": "DRAFT",
+      "assetStatus": "VECTOR_PROTOTYPE",
+      "configJson": "/assets/food/sandwich/cheese-3-in-1/config.json",
+      "fallbackPhoto": "/assets/food/hero.jpg",
+      "layerCount": 8,
+      "expectedMedia": {
+        "thumbnail": "/assets/food/sandwich/cheese-3-in-1/thumbnail.webp",
+        "hero": "/assets/food/sandwich/cheese-3-in-1/hero.webp",
+        "assembled": "/assets/food/sandwich/cheese-3-in-1/assembled.webp",
+        "exploded": "/assets/food/sandwich/cheese-3-in-1/exploded.webp",
+        "modelGlb": "/assets/food/sandwich/cheese-3-in-1/model.glb"
+      }
+    }
+  ],
+  "attributionNotice": "Current photographic fallbacks are local bundled project images. No external third-party photos were downloaded without explicit licensing review. Interactive layers are bespoke SVG vector prototypes."
+}

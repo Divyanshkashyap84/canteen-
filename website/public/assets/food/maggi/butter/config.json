@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "maggi__butter",
+  "menuItemId": "mg_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "butter",
+  "templateId": "maggi",
+  "categoryDisplay": "Maggi",
+  "name": "Butter Maggi",
+  "basePriceInr": 60,
+  "priceInr": 60,
+  "prepMinutes": 6,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt",
+    "steam"
+  ],
+  "cookingLabel": "Golden butter melting over noodles",
+  "accentColor": "#E07A16",
+  "stageBackground": "#FFF4DC",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Steaming Bowl",
+      "kind": "maggi_bowl",
+      "color": "#1E2D24",
+      "accent": "#E05A2B",
+      "offsetY": 70,
+      "assembledY": 26,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "noodles",
+      "label": "Springy Maggi Noodles",
+      "kind": "maggi_noodles",
+      "color": "#F2C138",
+      "accent": "#C97E12",
+      "offsetY": 18,
+      "assembledY": 4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "masala",
+      "label": "Maggi Tastemaker Masala",
+      "kind": "masala_dust",
+      "color": "#B8551E",
+      "accent": "#E06824",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "butter",
+      "label": "Melting Butter Dollop",
+      "kind": "butter_pat",
+      "color": "#FFE066",
+      "accent": "#FFF5B8",
+      "offsetY": -54,
+      "assembledY": -18,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Place bowl",
+    "Swirl noodles",
+    "Mix masala",
+    "Melt butter"
+  ],
+  "assets": {
+    "dir": "/assets/food/maggi/butter",
+    "configJson": "/assets/food/maggi/butter/config.json",
+    "thumbnail": "/assets/food/maggi/butter/thumbnail.webp",
+    "hero": "/assets/food/maggi/butter/hero.webp",
+    "assembled": "/assets/food/maggi/butter/assembled.webp",
+    "exploded": "/assets/food/maggi/butter/exploded.webp",
+    "modelGlb": "/assets/food/maggi/butter/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "butter": true,
+    "veg": false,
+    "doubleMasala": false,
+    "cheese": false
+  }
+}

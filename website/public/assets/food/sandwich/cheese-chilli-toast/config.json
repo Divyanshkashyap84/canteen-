@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__cheese-chilli-toast",
+  "menuItemId": "sw_15",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-chilli-toast",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Cheese Chilli Toast",
+  "basePriceInr": 110,
+  "priceInr": 110,
+  "prepMinutes": 8,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Grill marks & bubbling cheese",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Creamy Butter Spread",
+      "kind": "bread_spread",
+      "color": "#F8DC78",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "veg",
+      "label": "Chilli & Capsicum",
+      "kind": "sandwich_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94338",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Melted Cheese Layer",
+      "kind": "cheese_slice",
+      "color": "#FFD24C",
+      "accent": "#FFF0B2",
+      "offsetY": -58,
+      "assembledY": -20,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 5
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Layer veggies",
+    "Melt cheese",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/cheese-chilli-toast",
+    "configJson": "/assets/food/sandwich/cheese-chilli-toast/config.json",
+    "thumbnail": "/assets/food/sandwich/cheese-chilli-toast/thumbnail.webp",
+    "hero": "/assets/food/sandwich/cheese-chilli-toast/hero.webp",
+    "assembled": "/assets/food/sandwich/cheese-chilli-toast/assembled.webp",
+    "exploded": "/assets/food/sandwich/cheese-chilli-toast/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/cheese-chilli-toast/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": false,
+    "sev": false,
+    "alooMatar": false,
+    "veg": true,
+    "cheese": true,
+    "triple": false,
+    "choco": false
+  }
+}

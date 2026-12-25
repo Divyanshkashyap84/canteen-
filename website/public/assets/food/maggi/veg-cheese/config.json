@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "maggi__veg-cheese",
+  "menuItemId": "mg_06",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "veg-cheese",
+  "templateId": "maggi",
+  "categoryDisplay": "Maggi",
+  "name": "Veg Cheese Maggi",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 8,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Veggies tossed & cheese melted hot",
+  "accentColor": "#E07A16",
+  "stageBackground": "#FFF4DC",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Steaming Bowl",
+      "kind": "maggi_bowl",
+      "color": "#1E2D24",
+      "accent": "#E05A2B",
+      "offsetY": 70,
+      "assembledY": 26,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "noodles",
+      "label": "Springy Maggi Noodles",
+      "kind": "maggi_noodles",
+      "color": "#F2C138",
+      "accent": "#C97E12",
+      "offsetY": 18,
+      "assembledY": 4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "masala",
+      "label": "Maggi Tastemaker Masala",
+      "kind": "masala_dust",
+      "color": "#B8551E",
+      "accent": "#E06824",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veg",
+      "label": "Corn, Peas & Capsicum",
+      "kind": "maggi_vegs",
+      "color": "#2F9E44",
+      "accent": "#F2C94C",
+      "offsetY": -46,
+      "assembledY": -16,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Blanket of Grated Cheese",
+      "kind": "grated_cheese",
+      "color": "#FFD966",
+      "accent": "#FFF3B0",
+      "offsetY": -74,
+      "assembledY": -24,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Place bowl",
+    "Swirl noodles",
+    "Mix masala",
+    "Toss veggies",
+    "Blanket cheese"
+  ],
+  "assets": {
+    "dir": "/assets/food/maggi/veg-cheese",
+    "configJson": "/assets/food/maggi/veg-cheese/config.json",
+    "thumbnail": "/assets/food/maggi/veg-cheese/thumbnail.webp",
+    "hero": "/assets/food/maggi/veg-cheese/hero.webp",
+    "assembled": "/assets/food/maggi/veg-cheese/assembled.webp",
+    "exploded": "/assets/food/maggi/veg-cheese/exploded.webp",
+    "modelGlb": "/assets/food/maggi/veg-cheese/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "veg": true,
+    "doubleMasala": false,
+    "cheese": true
+  }
+}

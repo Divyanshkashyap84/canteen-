@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "beverages__tea",
+  "menuItemId": "bv_01",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "tea",
+  "templateId": "beverages",
+  "categoryDisplay": "Beverages",
+  "name": "Tea",
+  "basePriceInr": 10,
+  "priceInr": 10,
+  "prepMinutes": 2,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "liquid_pour",
+    "steam"
+  ],
+  "cookingLabel": "Masala Chai Brewing",
+  "accentColor": "#B66F39",
+  "stageBackground": "#FFF1E3",
+  "hasSteam": true,
+  "servingVessel": "cup",
+  "layers": [
+    {
+      "id": "cup",
+      "label": "Campus Hot Cup",
+      "kind": "cup_vessel",
+      "color": "#FFFDF8",
+      "accent": "#D6C7B5",
+      "offsetY": 66,
+      "assembledY": 20,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "liquid",
+      "label": "Ginger Cardamom Chai",
+      "kind": "cup_liquid",
+      "color": "#B66F39",
+      "accent": "#E6B786",
+      "offsetY": 4,
+      "assembledY": -2,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "froth",
+      "label": "Warm Milk Crema",
+      "kind": "cup_froth",
+      "color": "#E6B786",
+      "accent": "#FFFFFF",
+      "offsetY": -42,
+      "assembledY": -20,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "steam",
+      "label": "Aromatic Steam",
+      "kind": "steam_wisps",
+      "color": "#D6CEC4",
+      "offsetY": -80,
+      "assembledY": -48,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Set warm cup",
+    "Pour hot tea",
+    "Settle crema/froth",
+    "Rising fresh steam"
+  ],
+  "assets": {
+    "dir": "/assets/food/beverages/tea",
+    "configJson": "/assets/food/beverages/tea/config.json",
+    "thumbnail": "/assets/food/beverages/tea/thumbnail.webp",
+    "hero": "/assets/food/beverages/tea/hero.webp",
+    "assembled": "/assets/food/beverages/tea/assembled.webp",
+    "exploded": "/assets/food/beverages/tea/exploded.webp",
+    "modelGlb": "/assets/food/beverages/tea/model.glb",
+    "fallbackPhoto": "/assets/food/beverages.jpg"
+  },
+  "visualFlags": {
+    "beverage": "tea"
+  }
+}

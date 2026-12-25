@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "puff__masala-sev",
+  "menuItemId": "pf_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "masala-sev",
+  "templateId": "puff",
+  "categoryDisplay": "Puff",
+  "name": "Masala Sev Puff",
+  "basePriceInr": 35,
+  "priceInr": 35,
+  "prepMinutes": 3,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam"
+  ],
+  "cookingLabel": "Split puff loaded with masala sev",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF4E2",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "p_bot",
+      "label": "Flaky Pastry Base",
+      "kind": "puff_bottom",
+      "color": "#D99E4E",
+      "accent": "#B8762C",
+      "offsetY": 76,
+      "assembledY": 30,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "fill",
+      "label": "Spiced Potato Masala",
+      "kind": "puff_filling",
+      "color": "#A96023",
+      "accent": "#589C44",
+      "offsetY": 16,
+      "assembledY": 4,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "sev",
+      "label": "Masala Chutney & Sev",
+      "kind": "sev_ring",
+      "color": "#EAB539",
+      "accent": "#C93C2B",
+      "offsetY": -26,
+      "assembledY": -10,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "p_top",
+      "label": "Golden Pastry Lid",
+      "kind": "puff_top",
+      "color": "#CF8F3E",
+      "accent": "#F5D59B",
+      "offsetY": -90,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Split crisp pastry",
+    "Reveal potato masala",
+    "Top masala sev",
+    "Close puff"
+  ],
+  "assets": {
+    "dir": "/assets/food/puff/masala-sev",
+    "configJson": "/assets/food/puff/masala-sev/config.json",
+    "thumbnail": "/assets/food/puff/masala-sev/thumbnail.webp",
+    "hero": "/assets/food/puff/masala-sev/hero.webp",
+    "assembled": "/assets/food/puff/masala-sev/assembled.webp",
+    "exploded": "/assets/food/puff/masala-sev/exploded.webp",
+    "modelGlb": "/assets/food/puff/masala-sev/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "sev": true,
+    "cheese": false,
+    "mayo": false
+  }
+}

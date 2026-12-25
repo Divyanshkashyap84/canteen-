@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "pulav__veg-pulav",
+  "menuItemId": "pl_01",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "veg-pulav",
+  "templateId": "pulav",
+  "categoryDisplay": "Pulav",
+  "name": "Veg Pulav",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 8,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam",
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Aromatic vegetable butter steam",
+  "accentColor": "#3E8E41",
+  "stageBackground": "#F4F7E6",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Bowl",
+      "kind": "wok_bowl",
+      "color": "#34302C",
+      "accent": "#595149",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "rice",
+      "label": "Fragrant Basmati Rice",
+      "kind": "pulav_rice",
+      "color": "#F2E2B6",
+      "accent": "#D9C082",
+      "offsetY": 16,
+      "assembledY": 4,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "vegs",
+      "label": "Garden Peas & Carrots",
+      "kind": "pulav_vegs",
+      "color": "#3B9444",
+      "accent": "#E66B2C",
+      "offsetY": -18,
+      "assembledY": -6,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Warm bowl",
+    "Pour basmati rice",
+    "Fold garden veggies"
+  ],
+  "assets": {
+    "dir": "/assets/food/pulav/veg-pulav",
+    "configJson": "/assets/food/pulav/veg-pulav/config.json",
+    "thumbnail": "/assets/food/pulav/veg-pulav/thumbnail.webp",
+    "hero": "/assets/food/pulav/veg-pulav/hero.webp",
+    "assembled": "/assets/food/pulav/veg-pulav/assembled.webp",
+    "exploded": "/assets/food/pulav/veg-pulav/exploded.webp",
+    "modelGlb": "/assets/food/pulav/veg-pulav/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "hasPaneer": false
+  }
+}

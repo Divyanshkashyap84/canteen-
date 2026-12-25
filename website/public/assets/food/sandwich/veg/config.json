@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__veg",
+  "menuItemId": "sw_09",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "veg",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Veg Sandwich",
+  "basePriceInr": 60,
+  "priceInr": 60,
+  "prepMinutes": 6,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "none"
+  ],
+  "cookingLabel": "Freshly assembled soft layers",
+  "accentColor": "#27864A",
+  "stageBackground": "#F2F7EB",
+  "hasSteam": false,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Soft Bread Slice",
+      "kind": "bread_bottom",
+      "color": "#F2DEC0",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Mint Green Chutney",
+      "kind": "bread_spread",
+      "color": "#3E8C40",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "veg",
+      "label": "Fresh Veg Slices",
+      "kind": "sandwich_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94338",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "b_top",
+      "label": "Top Bread Slice",
+      "kind": "bread_top",
+      "color": "#F2DEC0",
+      "accent": "#FFF1D9",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Layer veggies",
+    "Close sandwich"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/veg",
+    "configJson": "/assets/food/sandwich/veg/config.json",
+    "thumbnail": "/assets/food/sandwich/veg/thumbnail.webp",
+    "hero": "/assets/food/sandwich/veg/hero.webp",
+    "assembled": "/assets/food/sandwich/veg/assembled.webp",
+    "exploded": "/assets/food/sandwich/veg/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/veg/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": false,
+    "jam": false,
+    "chutney": true,
+    "sev": false,
+    "alooMatar": false,
+    "veg": true,
+    "cheese": false,
+    "triple": false,
+    "choco": false
+  }
+}

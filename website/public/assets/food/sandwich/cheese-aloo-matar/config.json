@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__cheese-aloo-matar",
+  "menuItemId": "sw_13",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-aloo-matar",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Cheese Aloo Matar",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Grill marks & bubbling cheese",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Mint Green Chutney",
+      "kind": "bread_spread",
+      "color": "#3E8C40",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "aloo",
+      "label": "Aloo Matar Masala",
+      "kind": "aloo_matar_fill",
+      "color": "#BA7B24",
+      "accent": "#4C9A45",
+      "offsetY": 18,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "cheese",
+      "label": "Melted Cheese Layer",
+      "kind": "cheese_slice",
+      "color": "#FFD24C",
+      "accent": "#FFF0B2",
+      "offsetY": -58,
+      "assembledY": -20,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 5
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Pack aloo matar",
+    "Melt cheese",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/cheese-aloo-matar",
+    "configJson": "/assets/food/sandwich/cheese-aloo-matar/config.json",
+    "thumbnail": "/assets/food/sandwich/cheese-aloo-matar/thumbnail.webp",
+    "hero": "/assets/food/sandwich/cheese-aloo-matar/hero.webp",
+    "assembled": "/assets/food/sandwich/cheese-aloo-matar/assembled.webp",
+    "exploded": "/assets/food/sandwich/cheese-aloo-matar/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/cheese-aloo-matar/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": true,
+    "sev": false,
+    "alooMatar": true,
+    "veg": false,
+    "cheese": true,
+    "triple": false,
+    "choco": false
+  }
+}

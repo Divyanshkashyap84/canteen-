@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "dabeli__oil",
+  "menuItemId": "vd_02",
+  "variantLabel": "Oil",
+  "variantDeltaInr": 0,
+  "slug": "oil",
+  "templateId": "dabeli",
+  "categoryDisplay": "Dabeli",
+  "name": "Oil Dabeli",
+  "basePriceInr": 35,
+  "priceInr": 35,
+  "prepMinutes": 4,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "tawa_sear"
+  ],
+  "cookingLabel": "Classic Kutchi oil toast",
+  "accentColor": "#C93C44",
+  "stageBackground": "#FFEDE6",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#D99B4E",
+      "accent": "#FFF1D4",
+      "offsetY": 82,
+      "assembledY": 34,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "masala",
+      "label": "Dabeli Masala Filling",
+      "kind": "dabeli_masala",
+      "color": "#9C3C24",
+      "accent": "#D96A3A",
+      "offsetY": 28,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "toppings",
+      "label": "Peanuts & Pomegranate",
+      "kind": "dabeli_toppings",
+      "color": "#D13B47",
+      "accent": "#C88D48",
+      "offsetY": -16,
+      "assembledY": -6,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "sev",
+      "label": "Fine Crunchy Sev",
+      "kind": "sev_ring",
+      "color": "#EAB539",
+      "accent": "#F9DC75",
+      "offsetY": -38,
+      "assembledY": -14,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#C98439",
+      "offsetY": -100,
+      "assembledY": -42,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Open pav",
+    "Spread masala",
+    "Add peanuts & pomegranate",
+    "Sprinkle sev",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/dabeli/oil",
+    "configJson": "/assets/food/dabeli/oil/config.json",
+    "thumbnail": "/assets/food/dabeli/oil/thumbnail.webp",
+    "hero": "/assets/food/dabeli/oil/hero.webp",
+    "assembled": "/assets/food/dabeli/oil/assembled.webp",
+    "exploded": "/assets/food/dabeli/oil/exploded.webp",
+    "modelGlb": "/assets/food/dabeli/oil/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "cheese": false
+  }
+}

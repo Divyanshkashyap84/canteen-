@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /menu
+Allow: /studio
+Allow: /chat
+Disallow: /cart
+Disallow: /checkout
+Disallow: /payment
+Disallow: /track
+Disallow: /orders
+Disallow: /erp
+Disallow: /admin
+
+Sitemap: /sitemap.xml

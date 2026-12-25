@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "burger__cheese-veg-aloo-tikki",
+  "menuItemId": "bg_04",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-veg-aloo-tikki",
+  "templateId": "burger",
+  "categoryDisplay": "Burger",
+  "name": "Cheese Veg Aloo Tikki Burger",
+  "basePriceInr": 130,
+  "priceInr": 130,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Toasted bun & warm cheese melt",
+  "accentColor": "#D97B29",
+  "stageBackground": "#FFF0DF",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "bun_bot",
+      "label": "Toasted Bun Base",
+      "kind": "bun_bottom",
+      "color": "#D99643",
+      "accent": "#FBE6BE",
+      "offsetY": 92,
+      "assembledY": 42,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "sauce",
+      "label": "Creamy Burger Sauce",
+      "kind": "mayo_swirl",
+      "color": "#FFF5DE",
+      "accent": "#F29F58",
+      "offsetY": 56,
+      "assembledY": 24,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "veg",
+      "label": "Lettuce, Tomato & Cucumber",
+      "kind": "burger_veggies",
+      "color": "#3E9A48",
+      "accent": "#D94338",
+      "offsetY": 26,
+      "assembledY": 12,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "patty",
+      "label": "Herb Aloo Tikki Patty",
+      "kind": "aloo_patty",
+      "color": "#B86E22",
+      "accent": "#E0A145",
+      "offsetY": -4,
+      "assembledY": -2,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Melted Cheese Slice",
+      "kind": "cheese_slice",
+      "color": "#FFC93C",
+      "accent": "#FFE58F",
+      "offsetY": -36,
+      "assembledY": -16,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 4
+    },
+    {
+      "id": "bun_top",
+      "label": "Sesame Bun Crown",
+      "kind": "bun_top",
+      "color": "#CF842E",
+      "accent": "#FFF0CC",
+      "offsetY": -94,
+      "assembledY": -36,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 5
+    }
+  ],
+  "timelineSteps": [
+    "Set bottom bun",
+    "Spread sauce",
+    "Layer fresh veggies",
+    "Place aloo tikki",
+    "Melt cheese slice",
+    "Cap sesame bun"
+  ],
+  "assets": {
+    "dir": "/assets/food/burger/cheese-veg-aloo-tikki",
+    "configJson": "/assets/food/burger/cheese-veg-aloo-tikki/config.json",
+    "thumbnail": "/assets/food/burger/cheese-veg-aloo-tikki/thumbnail.webp",
+    "hero": "/assets/food/burger/cheese-veg-aloo-tikki/hero.webp",
+    "assembled": "/assets/food/burger/cheese-veg-aloo-tikki/assembled.webp",
+    "exploded": "/assets/food/burger/cheese-veg-aloo-tikki/exploded.webp",
+    "modelGlb": "/assets/food/burger/cheese-veg-aloo-tikki/model.glb",
+    "fallbackPhoto": "/assets/food/burger.jpg"
+  },
+  "visualFlags": {
+    "hasVeg": true,
+    "hasCheese": true
+  }
+}

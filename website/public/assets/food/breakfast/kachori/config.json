@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "breakfast__kachori",
+  "menuItemId": "bs_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "kachori",
+  "templateId": "breakfast",
+  "categoryDisplay": "Breakfast",
+  "name": "Kachori",
+  "basePriceInr": 30,
+  "priceInr": 30,
+  "prepMinutes": 3,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "frying_finish",
+    "steam"
+  ],
+  "cookingLabel": "Flaky golden fry & chutney",
+  "accentColor": "#C67B28",
+  "stageBackground": "#FFF7E0",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "main",
+      "label": "Crispy Lentil Kachori",
+      "kind": "kachori_disc",
+      "color": "#C9842E",
+      "accent": "#9A5B14",
+      "offsetY": 24,
+      "assembledY": 6,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "fill",
+      "label": "Spiced Dal Filling",
+      "kind": "filling_preview",
+      "color": "#96561E",
+      "accent": "#4C9A45",
+      "offsetY": -12,
+      "assembledY": -4,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Tamarind Dip",
+      "kind": "chutney_cup",
+      "color": "#3D8C40",
+      "accent": "#7A3519",
+      "offsetY": -44,
+      "assembledY": -14,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Crisp golden shell",
+    "Preview spiced filling",
+    "Serve with fresh chutney"
+  ],
+  "assets": {
+    "dir": "/assets/food/breakfast/kachori",
+    "configJson": "/assets/food/breakfast/kachori/config.json",
+    "thumbnail": "/assets/food/breakfast/kachori/thumbnail.webp",
+    "hero": "/assets/food/breakfast/kachori/hero.webp",
+    "assembled": "/assets/food/breakfast/kachori/assembled.webp",
+    "exploded": "/assets/food/breakfast/kachori/exploded.webp",
+    "modelGlb": "/assets/food/breakfast/kachori/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "kind": "kachori"
+  }
+}

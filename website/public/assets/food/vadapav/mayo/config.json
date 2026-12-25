@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "vadapav__mayo",
+  "menuItemId": "vd_01",
+  "variantLabel": "Mayo",
+  "variantDeltaInr": 20,
+  "slug": "mayo",
+  "templateId": "vadapav",
+  "categoryDisplay": "Vadapav",
+  "name": "Mayo Vadapav",
+  "basePriceInr": 35,
+  "priceInr": 55,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam"
+  ],
+  "cookingLabel": "Creamy mayo swirl layer",
+  "accentColor": "#FF6B35",
+  "stageBackground": "#FFF2E2",
+  "hasSteam": true,
+  "servingVessel": "wrapper",
+  "layers": [
+    {
+      "id": "pav_bot",
+      "label": "Pav Base",
+      "kind": "pav_bottom",
+      "color": "#D99B4E",
+      "accent": "#FFF1D4",
+      "offsetY": 78,
+      "assembledY": 32,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Green & Garlic Chutney",
+      "kind": "chutney_spread",
+      "color": "#3D8C40",
+      "accent": "#C73F2D",
+      "offsetY": 38,
+      "assembledY": 12,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "vada",
+      "label": "Golden Batata Vada",
+      "kind": "batata_vada",
+      "color": "#C67B28",
+      "accent": "#E9B949",
+      "offsetY": 0,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "mayo",
+      "label": "Creamy Mayo Swirl",
+      "kind": "mayo_swirl",
+      "color": "#FFFDF5",
+      "accent": "#EEDEC0",
+      "offsetY": -46,
+      "assembledY": -22,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "pav_top",
+      "label": "Pav Crown",
+      "kind": "pav_top",
+      "color": "#C98439",
+      "accent": "#FFF0CC",
+      "offsetY": -94,
+      "assembledY": -40,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Split pav",
+    "Apply chutney",
+    "Drop vada",
+    "Prep layer",
+    "Swirl mayo",
+    "Close pav"
+  ],
+  "assets": {
+    "dir": "/assets/food/vadapav/mayo",
+    "configJson": "/assets/food/vadapav/mayo/config.json",
+    "thumbnail": "/assets/food/vadapav/mayo/thumbnail.webp",
+    "hero": "/assets/food/vadapav/mayo/hero.webp",
+    "assembled": "/assets/food/vadapav/mayo/assembled.webp",
+    "exploded": "/assets/food/vadapav/mayo/exploded.webp",
+    "modelGlb": "/assets/food/vadapav/mayo/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "cheese": false,
+    "mayo": true
+  }
+}

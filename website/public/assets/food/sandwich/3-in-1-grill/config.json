@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__3-in-1-grill",
+  "menuItemId": "sw_16",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "3-in-1-grill",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "3-in-1 Grill",
+  "basePriceInr": 130,
+  "priceInr": 130,
+  "prepMinutes": 10,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "steam"
+  ],
+  "cookingLabel": "Triple-decker golden grill press",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Mint Green Chutney",
+      "kind": "bread_spread",
+      "color": "#3E8C40",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "aloo",
+      "label": "Aloo Matar Masala",
+      "kind": "aloo_matar_fill",
+      "color": "#BA7B24",
+      "accent": "#4C9A45",
+      "offsetY": 18,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veg",
+      "label": "Fresh Veg Slices",
+      "kind": "sandwich_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94338",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "sev",
+      "label": "Peanuts & Crunchy Sev",
+      "kind": "sev_ring",
+      "color": "#EAB539",
+      "accent": "#9E6123",
+      "offsetY": -22,
+      "assembledY": -8,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "b_mid",
+      "label": "Club Middle Bread",
+      "kind": "bread_mid",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": -36,
+      "assembledY": -14,
+      "motion": "slide_left",
+      "duration": 0.42,
+      "order": 4
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 6
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Pack aloo matar",
+    "Layer veggies",
+    "Sprinkle sing & sev",
+    "Add club bread",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/3-in-1-grill",
+    "configJson": "/assets/food/sandwich/3-in-1-grill/config.json",
+    "thumbnail": "/assets/food/sandwich/3-in-1-grill/thumbnail.webp",
+    "hero": "/assets/food/sandwich/3-in-1-grill/hero.webp",
+    "assembled": "/assets/food/sandwich/3-in-1-grill/assembled.webp",
+    "exploded": "/assets/food/sandwich/3-in-1-grill/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/3-in-1-grill/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": true,
+    "sev": true,
+    "alooMatar": true,
+    "veg": true,
+    "cheese": false,
+    "triple": true,
+    "choco": false
+  }
+}

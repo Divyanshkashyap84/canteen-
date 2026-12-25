@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chaat__samosa-chaat",
+  "menuItemId": "ch_10",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "samosa-chaat",
+  "templateId": "chaat",
+  "categoryDisplay": "Chaat",
+  "name": "Samosa Chaat",
+  "basePriceInr": 50,
+  "priceInr": 50,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Layered crushed base & fresh garnish",
+  "accentColor": "#E07A22",
+  "stageBackground": "#FFF4DF",
+  "hasSteam": false,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "base",
+      "label": "Crushed Samosa",
+      "kind": "chaat_samosa",
+      "color": "#D49A42",
+      "accent": "#9E6B24",
+      "offsetY": 64,
+      "assembledY": 18,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Sweet & Mint Chutneys",
+      "kind": "chutney_drizzle",
+      "color": "#3D8C40",
+      "accent": "#7A3018",
+      "offsetY": 18,
+      "assembledY": 0,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "curd",
+      "label": "Chilled Sweet Curd",
+      "kind": "curd_dollop",
+      "color": "#FFFDF5",
+      "accent": "#EFE9D9",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "sev",
+      "label": "Golden Nylon Sev",
+      "kind": "sev_ring",
+      "color": "#F0B93A",
+      "accent": "#FCE07C",
+      "offsetY": -46,
+      "assembledY": -16,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Place crispy base",
+    "Pour chutneys",
+    "Spoon chilled curd",
+    "Sprinkle sev"
+  ],
+  "assets": {
+    "dir": "/assets/food/chaat/samosa-chaat",
+    "configJson": "/assets/food/chaat/samosa-chaat/config.json",
+    "thumbnail": "/assets/food/chaat/samosa-chaat/thumbnail.webp",
+    "hero": "/assets/food/chaat/samosa-chaat/hero.webp",
+    "assembled": "/assets/food/chaat/samosa-chaat/assembled.webp",
+    "exploded": "/assets/food/chaat/samosa-chaat/exploded.webp",
+    "modelGlb": "/assets/food/chaat/samosa-chaat/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "base": "samosa",
+    "curd": true,
+    "cheese": false
+  }
+}

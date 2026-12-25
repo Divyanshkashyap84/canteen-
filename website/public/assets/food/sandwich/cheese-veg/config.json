@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__cheese-veg",
+  "menuItemId": "sw_14",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "cheese-veg",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Cheese Veg",
+  "basePriceInr": 100,
+  "priceInr": 100,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "grill_press",
+    "cheese_melt",
+    "steam"
+  ],
+  "cookingLabel": "Grill marks & bubbling cheese",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF2E0",
+  "hasSteam": true,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Grilled Bread Base",
+      "kind": "bread_bottom",
+      "color": "#CE9345",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Mint Green Chutney",
+      "kind": "bread_spread",
+      "color": "#3E8C40",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "veg",
+      "label": "Fresh Veg Slices",
+      "kind": "sandwich_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94338",
+      "offsetY": -8,
+      "assembledY": -4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "cheese",
+      "label": "Melted Cheese Layer",
+      "kind": "cheese_slice",
+      "color": "#FFD24C",
+      "accent": "#FFF0B2",
+      "offsetY": -58,
+      "assembledY": -20,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 5
+    },
+    {
+      "id": "b_top",
+      "label": "Golden Grill Top",
+      "kind": "bread_top",
+      "color": "#CE9345",
+      "accent": "#754116",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 4
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Layer veggies",
+    "Melt cheese",
+    "Grill golden crisp"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/cheese-veg",
+    "configJson": "/assets/food/sandwich/cheese-veg/config.json",
+    "thumbnail": "/assets/food/sandwich/cheese-veg/thumbnail.webp",
+    "hero": "/assets/food/sandwich/cheese-veg/hero.webp",
+    "assembled": "/assets/food/sandwich/cheese-veg/assembled.webp",
+    "exploded": "/assets/food/sandwich/cheese-veg/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/cheese-veg/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": true,
+    "jam": false,
+    "chutney": true,
+    "sev": false,
+    "alooMatar": false,
+    "veg": true,
+    "cheese": true,
+    "triple": false,
+    "choco": false
+  }
+}

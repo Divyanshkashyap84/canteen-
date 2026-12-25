@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "fries__peri-peri",
+  "menuItemId": "ff_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "peri-peri",
+  "templateId": "fries",
+  "categoryDisplay": "Fries",
+  "name": "Peri Peri French Fries",
+  "basePriceInr": 100,
+  "priceInr": 100,
+  "prepMinutes": 6,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Shaking zesty peri-peri spice",
+  "accentColor": "#D93B26",
+  "stageBackground": "#FFECE6",
+  "hasSteam": true,
+  "servingVessel": "carton",
+  "layers": [
+    {
+      "id": "box",
+      "label": "Kraft Serving Carton",
+      "kind": "fries_box",
+      "color": "#C83E2B",
+      "accent": "#FFF1D4",
+      "offsetY": 64,
+      "assembledY": 24,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "sticks",
+      "label": "Crispy Golden Batons",
+      "kind": "fries_sticks",
+      "color": "#F2B83B",
+      "accent": "#C98A1C",
+      "offsetY": -12,
+      "assembledY": -2,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "peri",
+      "label": "Fiery Peri-Peri Dust",
+      "kind": "peri_peri_dust",
+      "color": "#D93B26",
+      "accent": "#FF8042",
+      "offsetY": -48,
+      "assembledY": -12,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Position carton",
+    "Drop golden fries",
+    "Dust peri-peri spice"
+  ],
+  "assets": {
+    "dir": "/assets/food/fries/peri-peri",
+    "configJson": "/assets/food/fries/peri-peri/config.json",
+    "thumbnail": "/assets/food/fries/peri-peri/thumbnail.webp",
+    "hero": "/assets/food/fries/peri-peri/hero.webp",
+    "assembled": "/assets/food/fries/peri-peri/assembled.webp",
+    "exploded": "/assets/food/fries/peri-peri/exploded.webp",
+    "modelGlb": "/assets/food/fries/peri-peri/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "peri": true,
+    "cheese": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "puff__mayo",
+  "menuItemId": "pf_05",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "mayo",
+  "templateId": "puff",
+  "categoryDisplay": "Puff",
+  "name": "Mayo Puff",
+  "basePriceInr": 55,
+  "priceInr": 55,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "steam"
+  ],
+  "cookingLabel": "Crisp multi-layer baked pastry",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF4E2",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "p_bot",
+      "label": "Flaky Pastry Base",
+      "kind": "puff_bottom",
+      "color": "#D99E4E",
+      "accent": "#B8762C",
+      "offsetY": 76,
+      "assembledY": 30,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "fill",
+      "label": "Spiced Potato Masala",
+      "kind": "puff_filling",
+      "color": "#A96023",
+      "accent": "#589C44",
+      "offsetY": 16,
+      "assembledY": 4,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "mayo",
+      "label": "Garlic Mayo Layer",
+      "kind": "mayo_swirl",
+      "color": "#FFFDF5",
+      "offsetY": -36,
+      "assembledY": -12,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 3
+    },
+    {
+      "id": "p_top",
+      "label": "Golden Pastry Lid",
+      "kind": "puff_top",
+      "color": "#CF8F3E",
+      "accent": "#F5D59B",
+      "offsetY": -90,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Split crisp pastry",
+    "Reveal potato masala",
+    "Swirl mayo",
+    "Close puff"
+  ],
+  "assets": {
+    "dir": "/assets/food/puff/mayo",
+    "configJson": "/assets/food/puff/mayo/config.json",
+    "thumbnail": "/assets/food/puff/mayo/thumbnail.webp",
+    "hero": "/assets/food/puff/mayo/hero.webp",
+    "assembled": "/assets/food/puff/mayo/assembled.webp",
+    "exploded": "/assets/food/puff/mayo/exploded.webp",
+    "modelGlb": "/assets/food/puff/mayo/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "sev": false,
+    "cheese": false,
+    "mayo": true
+  }
+}

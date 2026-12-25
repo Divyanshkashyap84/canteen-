@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "puff__butter",
+  "menuItemId": "pf_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "butter",
+  "templateId": "puff",
+  "categoryDisplay": "Puff",
+  "name": "Butter Puff",
+  "basePriceInr": 30,
+  "priceInr": 30,
+  "prepMinutes": 3,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt",
+    "steam"
+  ],
+  "cookingLabel": "Crisp multi-layer baked pastry",
+  "accentColor": "#C97B22",
+  "stageBackground": "#FFF4E2",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "p_bot",
+      "label": "Flaky Pastry Base",
+      "kind": "puff_bottom",
+      "color": "#D99E4E",
+      "accent": "#B8762C",
+      "offsetY": 76,
+      "assembledY": 30,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "fill",
+      "label": "Spiced Potato Masala",
+      "kind": "puff_filling",
+      "color": "#A96023",
+      "accent": "#589C44",
+      "offsetY": 16,
+      "assembledY": 4,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "butter",
+      "label": "Warm Melted Butter",
+      "kind": "butter_pat",
+      "color": "#F8D45C",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "p_top",
+      "label": "Golden Pastry Lid",
+      "kind": "puff_top",
+      "color": "#CF8F3E",
+      "accent": "#F5D59B",
+      "offsetY": -90,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Split crisp pastry",
+    "Reveal potato masala",
+    "Brush butter",
+    "Close puff"
+  ],
+  "assets": {
+    "dir": "/assets/food/puff/butter",
+    "configJson": "/assets/food/puff/butter/config.json",
+    "thumbnail": "/assets/food/puff/butter/thumbnail.webp",
+    "hero": "/assets/food/puff/butter/hero.webp",
+    "assembled": "/assets/food/puff/butter/assembled.webp",
+    "exploded": "/assets/food/puff/butter/exploded.webp",
+    "modelGlb": "/assets/food/puff/butter/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "butter": true,
+    "sev": false,
+    "cheese": false,
+    "mayo": false
+  }
+}

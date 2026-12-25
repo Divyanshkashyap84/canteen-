@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "breakfast__poha",
+  "menuItemId": "bs_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "poha",
+  "templateId": "breakfast",
+  "categoryDisplay": "Breakfast",
+  "name": "Poha",
+  "basePriceInr": 30,
+  "priceInr": 30,
+  "prepMinutes": 4,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "seasoning_drop",
+    "steam"
+  ],
+  "cookingLabel": "Flattened rice tempering & garnish",
+  "accentColor": "#D69E2E",
+  "stageBackground": "#FFF7E0",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "poha",
+      "label": "Spiced Yellow Poha",
+      "kind": "poha_mound",
+      "color": "#F1C94A",
+      "accent": "#D49E1D",
+      "offsetY": 30,
+      "assembledY": 10,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "peanuts",
+      "label": "Peanuts & Curry Leaves",
+      "kind": "curry_peanuts",
+      "color": "#8C5220",
+      "accent": "#2E7D32",
+      "offsetY": -16,
+      "assembledY": -4,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "sev",
+      "label": "Sev & Lemon Wedge",
+      "kind": "sev_ring",
+      "color": "#EAB539",
+      "accent": "#F7EA59",
+      "offsetY": -50,
+      "assembledY": -14,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Serve warm poha",
+    "Add peanuts & curry leaves",
+    "Finish with sev & lemon"
+  ],
+  "assets": {
+    "dir": "/assets/food/breakfast/poha",
+    "configJson": "/assets/food/breakfast/poha/config.json",
+    "thumbnail": "/assets/food/breakfast/poha/thumbnail.webp",
+    "hero": "/assets/food/breakfast/poha/hero.webp",
+    "assembled": "/assets/food/breakfast/poha/assembled.webp",
+    "exploded": "/assets/food/breakfast/poha/exploded.webp",
+    "modelGlb": "/assets/food/breakfast/poha/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "kind": "poha"
+  }
+}

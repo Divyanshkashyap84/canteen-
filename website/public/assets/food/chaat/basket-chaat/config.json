@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chaat__basket-chaat",
+  "menuItemId": "ch_06",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "basket-chaat",
+  "templateId": "chaat",
+  "categoryDisplay": "Chaat",
+  "name": "Basket Chaat",
+  "basePriceInr": 60,
+  "priceInr": 60,
+  "prepMinutes": 5,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "seasoning_drop"
+  ],
+  "cookingLabel": "Chutneys drizzled & sev topped",
+  "accentColor": "#E07A22",
+  "stageBackground": "#FFF4DF",
+  "hasSteam": false,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "base",
+      "label": "Crisp Potato Basket",
+      "kind": "chaat_basket",
+      "color": "#D49A42",
+      "accent": "#9E6B24",
+      "offsetY": 64,
+      "assembledY": 18,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "chutney",
+      "label": "Sweet & Mint Chutneys",
+      "kind": "chutney_drizzle",
+      "color": "#3D8C40",
+      "accent": "#7A3018",
+      "offsetY": 18,
+      "assembledY": 0,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "curd",
+      "label": "Chilled Sweet Curd",
+      "kind": "curd_dollop",
+      "color": "#FFFDF5",
+      "accent": "#EFE9D9",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "sev",
+      "label": "Golden Nylon Sev",
+      "kind": "sev_ring",
+      "color": "#F0B93A",
+      "accent": "#FCE07C",
+      "offsetY": -46,
+      "assembledY": -16,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Place crispy base",
+    "Pour chutneys",
+    "Spoon chilled curd",
+    "Sprinkle sev"
+  ],
+  "assets": {
+    "dir": "/assets/food/chaat/basket-chaat",
+    "configJson": "/assets/food/chaat/basket-chaat/config.json",
+    "thumbnail": "/assets/food/chaat/basket-chaat/thumbnail.webp",
+    "hero": "/assets/food/chaat/basket-chaat/hero.webp",
+    "assembled": "/assets/food/chaat/basket-chaat/assembled.webp",
+    "exploded": "/assets/food/chaat/basket-chaat/exploded.webp",
+    "modelGlb": "/assets/food/chaat/basket-chaat/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "base": "basket",
+    "curd": true,
+    "cheese": false
+  }
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Smart Canteen Admin</string>
+    <string name="brand_university">Swaminarayan University</string>
+    <string name="brand_partner">DSCYBER</string>
+    <string name="auth_headline">Administration Portal</string>
+    <string name="auth_subtitle">Private owner, kitchen, and website management console for Swaminarayan University Smart Canteen.</string>
+    <string name="merchant_upi_default">susmartcanteen@paytm</string>
+    <string name="merchant_name_default">Smart Canteen</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_owner_orders">Orders</string>
+    <string name="nav_owner_kitchen">Kitchen</string>
+    <string name="nav_owner_menu">Menu</string>
+    <string name="nav_owner_admin">Admin</string>
+</resources>

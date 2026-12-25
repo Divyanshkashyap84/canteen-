@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "momos__fried",
+  "menuItemId": "mm_01",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "fried",
+  "templateId": "momos",
+  "categoryDisplay": "Momos",
+  "name": "Fried Momos",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 8,
+  "jainAvailable": false,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "frying_finish",
+    "steam"
+  ],
+  "cookingLabel": "Crisp golden plating with red dip",
+  "accentColor": "#C82F23",
+  "stageBackground": "#FFEDE6",
+  "hasSteam": true,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "momos",
+      "label": "Crisp Fried Dumplings",
+      "kind": "momo_dumplings",
+      "color": "#E3AA5C",
+      "accent": "#B0702B",
+      "offsetY": 28,
+      "assembledY": 8,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "dip",
+      "label": "Fiery Garlic Red Dip",
+      "kind": "red_dip",
+      "color": "#C82F23",
+      "accent": "#FF6B4A",
+      "offsetY": -16,
+      "assembledY": 4,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    }
+  ],
+  "timelineSteps": [
+    "Plate golden momos",
+    "Place fiery garlic dip"
+  ],
+  "assets": {
+    "dir": "/assets/food/momos/fried",
+    "configJson": "/assets/food/momos/fried/config.json",
+    "thumbnail": "/assets/food/momos/fried/thumbnail.webp",
+    "hero": "/assets/food/momos/fried/hero.webp",
+    "assembled": "/assets/food/momos/fried/assembled.webp",
+    "exploded": "/assets/food/momos/fried/exploded.webp",
+    "modelGlb": "/assets/food/momos/fried/model.glb",
+    "fallbackPhoto": "/assets/food/snacks.jpg"
+  },
+  "visualFlags": {
+    "peri": false
+  }
+}

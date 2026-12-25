@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "maggi__double-masala",
+  "menuItemId": "mg_04",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "double-masala",
+  "templateId": "maggi",
+  "categoryDisplay": "Maggi",
+  "name": "Double Masala Maggi",
+  "basePriceInr": 60,
+  "priceInr": 60,
+  "prepMinutes": 6,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "seasoning_drop",
+    "steam"
+  ],
+  "cookingLabel": "Extra bold double masala dust",
+  "accentColor": "#E07A16",
+  "stageBackground": "#FFF4DC",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Steaming Bowl",
+      "kind": "maggi_bowl",
+      "color": "#1E2D24",
+      "accent": "#E05A2B",
+      "offsetY": 70,
+      "assembledY": 26,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "noodles",
+      "label": "Springy Maggi Noodles",
+      "kind": "maggi_noodles",
+      "color": "#E39724",
+      "accent": "#C97E12",
+      "offsetY": 18,
+      "assembledY": 4,
+      "motion": "drop",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "masala",
+      "label": "Double Signature Masala",
+      "kind": "masala_dust",
+      "color": "#8C3016",
+      "accent": "#E06824",
+      "offsetY": -18,
+      "assembledY": -8,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Place bowl",
+    "Swirl noodles",
+    "Dust double masala"
+  ],
+  "assets": {
+    "dir": "/assets/food/maggi/double-masala",
+    "configJson": "/assets/food/maggi/double-masala/config.json",
+    "thumbnail": "/assets/food/maggi/double-masala/thumbnail.webp",
+    "hero": "/assets/food/maggi/double-masala/hero.webp",
+    "assembled": "/assets/food/maggi/double-masala/assembled.webp",
+    "exploded": "/assets/food/maggi/double-masala/exploded.webp",
+    "modelGlb": "/assets/food/maggi/double-masala/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "butter": false,
+    "veg": false,
+    "doubleMasala": true,
+    "cheese": false
+  }
+}

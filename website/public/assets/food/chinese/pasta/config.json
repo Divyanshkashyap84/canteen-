@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "chinese__pasta",
+  "menuItemId": "cn_05",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "pasta",
+  "templateId": "chinese",
+  "categoryDisplay": "Chinese",
+  "name": "Pasta",
+  "basePriceInr": 90,
+  "priceInr": 90,
+  "prepMinutes": 10,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "wok_toss",
+    "steam"
+  ],
+  "cookingLabel": "Herb sauce tossing & simmer",
+  "accentColor": "#C4452B",
+  "stageBackground": "#FCECE4",
+  "hasSteam": true,
+  "servingVessel": "bowl",
+  "layers": [
+    {
+      "id": "bowl",
+      "label": "Serving Wok Bowl",
+      "kind": "wok_bowl",
+      "color": "#242320",
+      "accent": "#44413B",
+      "offsetY": 60,
+      "assembledY": 22,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "gravy",
+      "label": "Herb Tomato Cream",
+      "kind": "gravy_pool",
+      "color": "#D65A31",
+      "accent": "#9E4B23",
+      "offsetY": 18,
+      "assembledY": 6,
+      "motion": "pour",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "main",
+      "label": "Penne Pasta",
+      "kind": "chinese_pasta",
+      "color": "#EBA84A",
+      "accent": "#B85A26",
+      "offsetY": -10,
+      "assembledY": -4,
+      "motion": "toss",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "veggies",
+      "label": "Peppers & Spring Onion",
+      "kind": "wok_veggies",
+      "color": "#2E8B4A",
+      "accent": "#D94B38",
+      "offsetY": -48,
+      "assembledY": -18,
+      "motion": "sprinkle",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Heat wok bowl",
+    "Simmer sauce",
+    "Toss main dish",
+    "Add crunchy veggies"
+  ],
+  "assets": {
+    "dir": "/assets/food/chinese/pasta",
+    "configJson": "/assets/food/chinese/pasta/config.json",
+    "thumbnail": "/assets/food/chinese/pasta/thumbnail.webp",
+    "hero": "/assets/food/chinese/pasta/hero.webp",
+    "assembled": "/assets/food/chinese/pasta/assembled.webp",
+    "exploded": "/assets/food/chinese/pasta/exploded.webp",
+    "modelGlb": "/assets/food/chinese/pasta/model.glb",
+    "fallbackPhoto": "/assets/food/meals.jpg"
+  },
+  "visualFlags": {
+    "style": "pasta",
+    "gravy": true,
+    "hasPaneer": false
+  }
+}

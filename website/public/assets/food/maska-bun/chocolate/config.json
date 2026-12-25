@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "maska-bun__chocolate",
+  "menuItemId": "mb_03",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "chocolate",
+  "templateId": "maska-bun",
+  "categoryDisplay": "Maska Bun",
+  "name": "Chocolate Maska Bun",
+  "basePriceInr": 50,
+  "priceInr": 50,
+  "prepMinutes": 3,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "butter_melt",
+    "steam"
+  ],
+  "cookingLabel": "Warm chocolate & butter melt",
+  "accentColor": "#5B311E",
+  "stageBackground": "#F6EBE4",
+  "hasSteam": false,
+  "servingVessel": "plate",
+  "layers": [
+    {
+      "id": "bun_bot",
+      "label": "Soft Bakery Bun",
+      "kind": "maska_bottom",
+      "color": "#E5AD60",
+      "accent": "#FFF1D6",
+      "offsetY": 68,
+      "assembledY": 28,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "butter",
+      "label": "Whipped Salted Butter",
+      "kind": "butter_spread",
+      "color": "#FBE07B",
+      "accent": "#FFF6C8",
+      "offsetY": 20,
+      "assembledY": 6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "choco",
+      "label": "Melted Chocolate Spread",
+      "kind": "choco_spread",
+      "color": "#4E2A1A",
+      "accent": "#824D30",
+      "offsetY": -16,
+      "assembledY": -6,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 2
+    },
+    {
+      "id": "bun_top",
+      "label": "Glazed Bun Top",
+      "kind": "maska_top",
+      "color": "#D8923A",
+      "accent": "#FDEAC4",
+      "offsetY": -80,
+      "assembledY": -32,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 3
+    }
+  ],
+  "timelineSteps": [
+    "Slice bakery bun",
+    "Spread whipped butter",
+    "Spread chocolate",
+    "Close bun"
+  ],
+  "assets": {
+    "dir": "/assets/food/maska-bun/chocolate",
+    "configJson": "/assets/food/maska-bun/chocolate/config.json",
+    "thumbnail": "/assets/food/maska-bun/chocolate/thumbnail.webp",
+    "hero": "/assets/food/maska-bun/chocolate/hero.webp",
+    "assembled": "/assets/food/maska-bun/chocolate/assembled.webp",
+    "exploded": "/assets/food/maska-bun/chocolate/exploded.webp",
+    "modelGlb": "/assets/food/maska-bun/chocolate/model.glb",
+    "fallbackPhoto": "/assets/food/beverages.jpg"
+  },
+  "visualFlags": {
+    "jam": false,
+    "choco": true
+  }
+}

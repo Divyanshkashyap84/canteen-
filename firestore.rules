@@ -1,0 +1,319 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        (
+          request.auth.token.email_verified == true &&
+          request.auth.token.email == 'divyanshkashyap955@gmail.com'
+        ) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isOptString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isOptInt(data, field, minVal, maxVal) {
+      return !(field in data) || (data[field] is int && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+             data.department is string && data.department.size() >= 1 && data.department.size() <= 60 &&
+             data.role in ['STUDENT', 'STAFF', 'OWNER'] &&
+             isOptString(data, 'email', 160) &&
+             isOptString(data, 'enrollmentNo', 40) &&
+             isOptString(data, 'phone', 20) &&
+             (!('savedDishIds' in data) || (data.savedDishIds is list && data.savedDishIds.size() <= 84 && (data.savedDishIds.size() == 0 || data.savedDishIds[0] is string))) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidMenuItem(data) {
+      return data.name is string && data.name.size() >= 1 && data.name.size() <= 80 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 40 &&
+             data.description is string && data.description.size() <= 240 &&
+             data.priceInr is int && data.priceInr >= 1 && data.priceInr <= 5000 &&
+             data.prepMinutes is int && data.prepMinutes >= 1 && data.prepMinutes <= 120 &&
+             data.imageGroup in ['HERO', 'SNACKS', 'MEALS', 'BEVERAGES'] &&
+             isOptString(data, 'variantsJson', 400) &&
+             data.vegetarian is bool &&
+             data.jainAvailable is bool &&
+             data.bestseller is bool &&
+             data.available is bool &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidBreakSlot(data) {
+      return data.department is string && data.department.size() >= 1 && data.department.size() <= 60 &&
+             data.label is string && data.label.size() >= 1 && data.label.size() <= 60 &&
+             data.windowText is string && data.windowText.size() >= 1 && data.windowText.size() <= 60 &&
+             data.capacity is int && data.capacity >= 1 && data.capacity <= 500 &&
+             data.reservedCount is int && data.reservedCount >= 0 && data.reservedCount <= data.capacity &&
+             data.slotStatus in ['OPEN', 'CLOSED'] &&
+             data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 200 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidOrder(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.studentName is string && data.studentName.size() >= 1 && data.studentName.size() <= 80 &&
+             data.department is string && data.department.size() >= 1 && data.department.size() <= 60 &&
+             data.slotId is string && data.slotId.size() >= 1 && data.slotId.size() <= 128 &&
+             data.slotLabel is string && data.slotLabel.size() >= 1 && data.slotLabel.size() <= 80 &&
+             data.itemsSummary is string && data.itemsSummary.size() >= 1 && data.itemsSummary.size() <= 1200 &&
+             data.itemCount is int && data.itemCount >= 1 && data.itemCount <= 100 &&
+             data.totalAmountInr is int && data.totalAmountInr >= 1 && data.totalAmountInr <= 50000 &&
+             data.paymentMethod in ['PAYTM_UPI', 'CASH'] &&
+             data.utrReference is string && data.utrReference.size() <= 64 &&
+             data.receiptHash is string && data.receiptHash.size() <= 128 &&
+             isOptString(data, 'receiptMetaSummary', 300) &&
+             isOptInt(data, 'aiExtractedAmount', 0, 100000) &&
+             isOptString(data, 'aiExtractedUtr', 64) &&
+             isOptString(data, 'aiExtractedRecipient', 120) &&
+             isOptString(data, 'aiExtractedTime', 80) &&
+             isOptString(data, 'aiExtractedStatus', 60) &&
+             isOptInt(data, 'layerReceiptScore', 0, 100) &&
+             isOptString(data, 'layerImageRisk', 40) &&
+             data.layerDuplicateFlag is bool &&
+             data.layerReconciled is bool &&
+             data.merchantConfirmed is bool &&
+             isOptString(data, 'merchantRefId', 80) &&
+             data.paymentState in ['SUSPICIOUS', 'UNVERIFIED', 'CONFIRMED'] &&
+             isOptString(data, 'verificationNotes', 600) &&
+             data.orderStatus in ['SUBMITTED', 'ACCEPTED', 'PREPARING', 'READY', 'COLLECTED', 'REJECTED'] &&
+             isOptString(data, 'rejectionReason', 240) &&
+             data.tokenCode is string && data.tokenCode.size() >= 3 && data.tokenCode.size() <= 20 &&
+             data.pickupPin is string && data.pickupPin.size() >= 4 && data.pickupPin.size() <= 8 &&
+             data.refundState in ['NONE', 'REQUESTED', 'AUTO_INITIATED', 'MANUAL_PENDING', 'COMPLETED'] &&
+             isOptString(data, 'refundReason', 240) &&
+             isOptString(data, 'refundReference', 80) &&
+             isOptInt(data, 'rating', 0, 5) &&
+             isOptString(data, 'ratingNote', 240) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidFingerprint(data) {
+      return data.fingerprintType in ['UTR', 'IMAGE_SHA256'] &&
+             data.ownerUid is string && data.ownerUid.size() >= 1 && data.ownerUid.size() <= 128 &&
+             data.orderId is string && data.orderId.size() >= 1 && data.orderId.size() <= 128 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidMerchantSettings(data) {
+      return data.canteenName is string && data.canteenName.size() >= 1 && data.canteenName.size() <= 80 &&
+             data.upiVpa is string && data.upiVpa.size() >= 3 && data.upiVpa.size() <= 100 &&
+             data.canteenOpen is bool &&
+             data.announcement is string && data.announcement.size() <= 240 &&
+             isOptString(data, 'openingHours', 80) &&
+             isOptInt(data, 'defaultSlotCapacity', 1, 500) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidAudit(data) {
+      return data.orderId is string && data.orderId.size() >= 1 && data.orderId.size() <= 128 &&
+             data.submittedBy is string && data.submittedBy.size() >= 1 && data.submittedBy.size() <= 128 &&
+             data.paymentState in ['SUSPICIOUS', 'UNVERIFIED', 'CONFIRMED'] &&
+             data.summary is string && data.summary.size() >= 1 && data.summary.size() <= 500 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       isOwner(userId) &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().role == 'STUDENT' &&
+                       incoming().keys().hasAll(['userId', 'displayName', 'department', 'role', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'displayName', 'email', 'department', 'enrollmentNo', 'phone', 'savedDishIds', 'role', 'createdAt', 'updatedAt']) &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt && (
+                         (isOwner(userId) &&
+                          incoming().role == existing().role &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'department', 'enrollmentNo', 'phone', 'savedDishIds', 'updatedAt'])) ||
+                         (isAdmin() &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'department', 'enrollmentNo', 'phone', 'savedDishIds', 'role', 'updatedAt']))
+                       );
+
+      allow delete: if isOwner(userId) || isAdmin();
+    }
+
+    match /admins/{adminId} {
+      allow get: if isSignedIn() && isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow list, create, update, delete: if isAdmin();
+    }
+
+    match /menu_items/{itemId} {
+      allow get: if isSignedIn() && isValidId(itemId);
+      allow list: if isSignedIn();
+      allow create: if isAdmin() &&
+                       isValidId(itemId) &&
+                       incoming().keys().hasAll(['name', 'category', 'description', 'priceInr', 'prepMinutes', 'imageGroup', 'vegetarian', 'jainAvailable', 'bestseller', 'available', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['name', 'category', 'description', 'priceInr', 'prepMinutes', 'imageGroup', 'variantsJson', 'vegetarian', 'jainAvailable', 'bestseller', 'available', 'createdAt', 'updatedAt']) &&
+                       isValidMenuItem(incoming());
+      allow update: if isAdmin() &&
+                       isValidId(itemId) &&
+                       isValidMenuItem(incoming()) &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['name', 'category', 'description', 'priceInr', 'prepMinutes', 'imageGroup', 'variantsJson', 'vegetarian', 'jainAvailable', 'bestseller', 'available', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(itemId);
+    }
+
+    match /break_slots/{slotId} {
+      allow get: if isSignedIn() && isValidId(slotId);
+      allow list: if isSignedIn();
+      allow create: if isAdmin() &&
+                       isValidId(slotId) &&
+                       incoming().keys().hasAll(['department', 'label', 'windowText', 'capacity', 'reservedCount', 'slotStatus', 'sortOrder', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['department', 'label', 'windowText', 'capacity', 'reservedCount', 'slotStatus', 'sortOrder', 'createdAt', 'updatedAt']) &&
+                       isValidBreakSlot(incoming());
+      allow update: if isSignedIn() &&
+                       isValidId(slotId) &&
+                       isValidBreakSlot(incoming()) &&
+                       incoming().createdAt == existing().createdAt && (
+                         (isAdmin() &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['department', 'label', 'windowText', 'capacity', 'reservedCount', 'slotStatus', 'sortOrder', 'updatedAt'])) ||
+                         (existing().slotStatus == 'OPEN' &&
+                          incoming().reservedCount == existing().reservedCount + 1 &&
+                          incoming().reservedCount <= existing().capacity &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['reservedCount', 'updatedAt']))
+                       );
+      allow delete: if isAdmin() && isValidId(slotId);
+    }
+
+    match /orders/{orderId} {
+      allow get: if isSignedIn() && isValidId(orderId) && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+
+      allow create: if isSignedIn() &&
+                       isValidId(orderId) &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().orderStatus == 'SUBMITTED' &&
+                       incoming().paymentState in ['SUSPICIOUS', 'UNVERIFIED'] &&
+                       incoming().merchantConfirmed == false &&
+                       incoming().refundState == 'NONE' &&
+                       incoming().keys().hasAll([
+                         'userId', 'studentName', 'department', 'slotId', 'slotLabel',
+                         'itemsSummary', 'itemCount', 'totalAmountInr', 'paymentMethod',
+                         'utrReference', 'receiptHash', 'layerDuplicateFlag', 'layerReconciled',
+                         'merchantConfirmed', 'paymentState', 'orderStatus', 'tokenCode',
+                         'pickupPin', 'refundState', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'studentName', 'department', 'slotId', 'slotLabel',
+                         'itemsSummary', 'itemCount', 'totalAmountInr', 'paymentMethod',
+                         'utrReference', 'receiptHash', 'receiptMetaSummary',
+                         'aiExtractedAmount', 'aiExtractedUtr', 'aiExtractedRecipient',
+                         'aiExtractedTime', 'aiExtractedStatus', 'layerReceiptScore',
+                         'layerImageRisk', 'layerDuplicateFlag', 'layerReconciled',
+                         'merchantConfirmed', 'merchantRefId', 'paymentState',
+                         'verificationNotes', 'orderStatus', 'rejectionReason',
+                         'tokenCode', 'pickupPin', 'refundState', 'refundReason',
+                         'refundReference', 'rating', 'ratingNote', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidOrder(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(orderId) &&
+                       isValidOrder(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt && (
+                         isAdmin() ||
+                         (
+                           existing().userId == request.auth.uid &&
+                           existing().orderStatus in ['SUBMITTED', 'REJECTED'] &&
+                           existing().refundState == 'NONE' &&
+                           incoming().refundState == 'REQUESTED' &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['refundState', 'refundReason', 'updatedAt'])
+                         ) ||
+                         (
+                           existing().userId == request.auth.uid &&
+                           existing().orderStatus == 'COLLECTED' &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['rating', 'ratingNote', 'updatedAt'])
+                         )
+                       );
+
+      allow delete: if isAdmin() && isValidId(orderId);
+    }
+
+    match /receipt_fingerprints/{fingerprintId} {
+      allow get: if isSignedIn() && isValidId(fingerprintId);
+      allow list: if isAdmin();
+      allow create: if isSignedIn() &&
+                       isValidId(fingerprintId) &&
+                       incoming().ownerUid == request.auth.uid &&
+                       incoming().keys().hasAll(['fingerprintType', 'ownerUid', 'orderId', 'createdAt']) &&
+                       incoming().keys().hasOnly(['fingerprintType', 'ownerUid', 'orderId', 'createdAt']) &&
+                       isValidFingerprint(incoming());
+      allow update, delete: if isAdmin() && isValidId(fingerprintId);
+    }
+
+    match /merchant_settings/{settingId} {
+      allow get: if isSignedIn() && isValidId(settingId);
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() &&
+                               isValidId(settingId) &&
+                               incoming().keys().hasAll(['canteenName', 'upiVpa', 'canteenOpen', 'announcement', 'updatedAt']) &&
+                               incoming().keys().hasOnly(['canteenName', 'upiVpa', 'canteenOpen', 'announcement', 'openingHours', 'defaultSlotCapacity', 'updatedAt']) &&
+                               isValidMerchantSettings(incoming());
+      allow delete: if isAdmin() && isValidId(settingId);
+    }
+
+    match /verification_audits/{auditId} {
+      allow get, list: if isAdmin();
+      allow create: if isSignedIn() &&
+                       isValidId(auditId) &&
+                       incoming().submittedBy == request.auth.uid &&
+                       incoming().paymentState in ['SUSPICIOUS', 'UNVERIFIED'] &&
+                       incoming().keys().hasAll(['orderId', 'submittedBy', 'paymentState', 'summary', 'createdAt']) &&
+                       incoming().keys().hasOnly(['orderId', 'submittedBy', 'paymentState', 'summary', 'createdAt']) &&
+                       isValidAudit(incoming());
+      allow update, delete: if isAdmin() && isValidId(auditId);
+    }
+  }
+}

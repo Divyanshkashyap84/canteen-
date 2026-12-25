@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "DRAFT_ILLUSTRATIVE_VECTOR_PROTOTYPE",
+  "note": "Generated from Smart Canteen menu registry. Replace photo/GLB files and flip recipeStatus to APPROVED after canteen sign-off.",
+  "id": "sandwich__jam-sandwich",
+  "menuItemId": "sw_02",
+  "variantLabel": "Regular",
+  "variantDeltaInr": 0,
+  "slug": "jam-sandwich",
+  "templateId": "sandwich",
+  "categoryDisplay": "Sandwiches",
+  "name": "Jam Sandwich",
+  "basePriceInr": 35,
+  "priceInr": 35,
+  "prepMinutes": 3,
+  "jainAvailable": true,
+  "recipeStatus": "DRAFT",
+  "assetStatus": "VECTOR_PROTOTYPE",
+  "cookingEffects": [
+    "none"
+  ],
+  "cookingLabel": "Freshly assembled soft layers",
+  "accentColor": "#27864A",
+  "stageBackground": "#F2F7EB",
+  "hasSteam": false,
+  "servingVessel": "board",
+  "layers": [
+    {
+      "id": "b_bot",
+      "label": "Soft Bread Slice",
+      "kind": "bread_bottom",
+      "color": "#F2DEC0",
+      "accent": "#FFF1D9",
+      "offsetY": 90,
+      "assembledY": 38,
+      "motion": "rise",
+      "duration": 0.42,
+      "order": 0
+    },
+    {
+      "id": "spread",
+      "label": "Sweet Fruit Jam",
+      "kind": "bread_spread",
+      "color": "#C82A4D",
+      "offsetY": 46,
+      "assembledY": 18,
+      "motion": "spread",
+      "duration": 0.42,
+      "order": 1
+    },
+    {
+      "id": "b_top",
+      "label": "Top Bread Slice",
+      "kind": "bread_top",
+      "color": "#F2DEC0",
+      "accent": "#FFF1D9",
+      "offsetY": -96,
+      "assembledY": -34,
+      "motion": "press",
+      "duration": 0.42,
+      "order": 2
+    }
+  ],
+  "timelineSteps": [
+    "Place base bread",
+    "Spread base layer",
+    "Close sandwich"
+  ],
+  "assets": {
+    "dir": "/assets/food/sandwich/jam-sandwich",
+    "configJson": "/assets/food/sandwich/jam-sandwich/config.json",
+    "thumbnail": "/assets/food/sandwich/jam-sandwich/thumbnail.webp",
+    "hero": "/assets/food/sandwich/jam-sandwich/hero.webp",
+    "assembled": "/assets/food/sandwich/jam-sandwich/assembled.webp",
+    "exploded": "/assets/food/sandwich/jam-sandwich/exploded.webp",
+    "modelGlb": "/assets/food/sandwich/jam-sandwich/model.glb",
+    "fallbackPhoto": "/assets/food/hero.jpg"
+  },
+  "visualFlags": {
+    "grilled": false,
+    "jam": true,
+    "chutney": false,
+    "sev": false,
+    "alooMatar": false,
+    "veg": false,
+    "cheese": false,
+    "triple": false,
+    "choco": false
+  }
+}
